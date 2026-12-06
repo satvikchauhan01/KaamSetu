@@ -26,6 +26,18 @@ test('a complete production configuration starts, with warnings for test-only ad
   assert.ok(warnings.some((w) => /PAYMENT_PROVIDER=mock/.test(w)));
 });
 
+test('CLIENT_URL tolerates a trailing slash and capitals, as pasted from a browser bar', () => {
+  const code = `import(${JSON.stringify(envFile)}).then((m) => console.log(JSON.stringify([m.env.clientUrl, m.env.clientOrigins])))`;
+  const run = spawnSync(process.execPath, ['-e', code], {
+    cwd: emptyDir, encoding: 'utf8',
+    env: { PATH: process.env.PATH, SystemRoot: process.env.SystemRoot, ...good, CLIENT_URL: 'https://KaamSetu-App.vercel.app/ , http://localhost:5173/' },
+  });
+  assert.equal(run.status, 0, run.stderr);
+  const [clientUrl, origins] = JSON.parse(run.stdout);
+  assert.equal(clientUrl, 'https://KaamSetu-App.vercel.app');
+  assert.deepEqual(origins, ['https://kaamsetu-app.vercel.app', 'http://localhost:5173']);
+});
+
 test('TRUST_PROXY=2 (Vercel rewrites in front of Render) is accepted', () => {
   const run = load({ ...good, TRUST_PROXY: '2' });
   assert.equal(run.status, 0, run.stderr);

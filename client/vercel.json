@@ -5,8 +5,8 @@
       "destination": "https://kaamsetu-gcs8.onrender.com/api/:path*"
     },
     {
-      "source": "/socket.io/:path*",
-      "destination": "https://kaamsetu-gcs8.onrender.com/socket.io/:path*"
+      "source": "/socket.io/(.*)",
+      "destination": "https://kaamsetu-gcs8.onrender.com/socket.io/$1"
     },
     {
       "source": "/((?!api/|socket\\.io/|assets/|icons/|sw\\.js$|manifest\\.webmanifest$|favicon\\.svg$).*)",

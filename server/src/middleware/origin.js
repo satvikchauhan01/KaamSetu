@@ -1,5 +1,6 @@
 import { env } from '../config/env.js';
 import { AppError } from '../utils/errors.js';
+import { logger } from '../utils/logger.js';
 
 const SAFE_METHODS = new Set(['GET', 'HEAD', 'OPTIONS']);
 
@@ -11,6 +12,8 @@ const SAFE_METHODS = new Set(['GET', 'HEAD', 'OPTIONS']);
 export function checkOrigin(req, res, next) {
   if (SAFE_METHODS.has(req.method)) return next();
   const origin = req.get('origin');
-  if (!origin || env.clientOrigins.includes(origin)) return next();
+  if (!origin || env.clientOrigins.includes(origin.toLowerCase())) return next();
+  // Logged so a wrong CLIENT_URL after a deploy shows up plainly in the server log.
+  logger.warn('Write refused: Origin is not in CLIENT_URL', { origin, allowed: env.clientOrigins, path: req.originalUrl });
   throw new AppError(403, 'BAD_ORIGIN', 'This request did not come from the KaamSetu app');
 }

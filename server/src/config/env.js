@@ -51,8 +51,9 @@ export const env = Object.freeze({
   jwtSecret: secret('JWT_SECRET'),
   otpSecret: secret('OTP_SECRET'),
   // Several origins may be given, separated by commas (e.g. a preview and a live site).
-  clientUrl: clientUrl.split(',')[0].trim(),
-  clientOrigins: clientUrl.split(',').map((o) => o.trim()).filter(Boolean),
+  // A browser's Origin never ends in "/", so "https://x.vercel.app/" is read as "https://x.vercel.app".
+  clientUrl: clientUrl.split(',')[0].trim().replace(/\/+$/, ''),
+  clientOrigins: clientUrl.split(',').map((o) => o.trim().replace(/\/+$/, '').toLowerCase()).filter(Boolean),
   cookieSecure,
   cookieSameSite: sameSite,
   trustProxy,
