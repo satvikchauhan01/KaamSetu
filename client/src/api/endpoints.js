@@ -1,4 +1,5 @@
 import { api } from './client.js';
+import { apiPath } from '../lib/config.js';
 
 export const auth = {
   me: () => api.get('/auth/me'),
@@ -44,7 +45,7 @@ export const documents = {
     form.append('file', file);
     return api.upload('/documents', form);
   },
-  fileUrl: (id) => `/api/v1/documents/${id}/file`,
+  fileUrl: (id) => apiPath(`/documents/${id}/file`),
 };
 
 export const bookings = {
@@ -75,7 +76,7 @@ export const payments = {
   recordCash: (bookingId) => api.post(`/payments/${bookingId}/cash`),
   confirmCash: (bookingId) => api.post(`/payments/${bookingId}/cash/confirm`),
   denyCash: (bookingId) => api.post(`/payments/${bookingId}/cash/deny`),
-  invoiceUrl: (bookingId) => `/api/v1/payments/${bookingId}/invoice`,
+  invoiceUrl: (bookingId) => apiPath(`/payments/${bookingId}/invoice`),
 };
 
 export const reviews = {

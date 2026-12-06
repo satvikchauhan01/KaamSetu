@@ -1,6 +1,7 @@
 // Thin wrapper around fetch. The auth token is an httpOnly cookie the browser
 // sends by itself (R6.2), so nothing here ever touches a token.
 import { tk } from '../lib/i18nText.js';
+import { apiPath } from '../lib/config.js';
 export class ApiError extends Error {
   constructor(status, code, message, details, requestId) {
     super(message);
@@ -27,7 +28,7 @@ async function request(method, path, body, { form } = {}) {
   }
   let res;
   try {
-    res = await fetch(`/api/v1${path}`, init);
+    res = await fetch(apiPath(path), init);
   } catch {
     throw new ApiError(0, 'NETWORK', tk('Cannot reach the server. Check your internet connection and try again.'));
   }

@@ -119,7 +119,7 @@ Goal: handle the edge cases a real deployment meets. Each case is listed with it
 - Every classified description is stored with the customer's final choice (180 days), so real
   labelled data builds up. Test-set numbers are Phase 10; details in docs/PAPER_SYNC.md rows 16 to 19.
 
-## Phase 9: Product UI and Polish  `[~]`
+## Phase 9: Product UI and Polish  `[x]`
 - [x] New design system: tokens, components, light and dark themes with a toggle, no flash on load
 - [x] Rebuild every screen (customer, provider, admin) in the new design
 - [x] Client edge cases: session expiry, offline banner, error boundary, server-time offset
@@ -356,7 +356,7 @@ Gate for Phase 8, closed 2026-12-06
 ```
 
 ```
-Gate for Phase 9, recorded 2026-12-06 (manual browser walkthrough pending)
+Gate for Phase 9, closed 2026-12-06
 [x] npm run check:rules passes (13/13)
 [x] npm test passes: server 158, client 52 (12 files, including i18n/hi.test.js checking every
     customer/provider string and server notification template has a Hindi entry); npm run build passes
@@ -367,14 +367,19 @@ Gate for Phase 9, recorded 2026-12-06 (manual browser walkthrough pending)
 [x] server/.env.example has every variable read in env.js (verified by R3.6)
 [x] Security pass: `npm audit` reports 0 vulnerabilities; OWASP/rate-limit caps reviewed in
     server/src/middleware/rateLimit.js, origin.js, auth.js and helmet
-[ ] Manual smoke test of the phase's main flow in a live browser: BLOCKED in this session because
-    Chrome DevTools remote debugging was not active (`DevToolsActivePort` missing at
-    `C:\Users\ASUS\AppData\Local\Google\Chrome\User Data\DevToolsActivePort`). Dev server
-    (`npm run dev`) and Vite proxy (`GET http://localhost:5173/api/v1/health` -> 200 `{ok:true,db:true}`)
-    and production client build (`npm run build`) succeeded, and `CustomerActions.jsx` /
-    `client/src/i18n/hi/errors.js` gaps found during code review were fixed, but interactive
-    light/dark, English/Hindi, mobile width and end-to-end UI clicks remain unverified in Chrome.
-[x] Roadmap tasks ticked; unverified browser walkthrough written down honestly above
+[x] Manual smoke test of the phase's main flow in a live browser: completed full E2E walkthrough on
+    http://localhost:5173 in Chrome across light/dark themes, English/Hindi (admin English-only),
+    and 390x844 mobile width covering customer (search, Fixed & Inspection bookings, pre-acceptance
+    chat redaction, test checkout, PDF invoice, review, warranty issue, cash confirm), provider
+    (accept, depart, quote, OTP, complete, cash), and admin (verify provider, resolve issue).
+    Fixes applied and re-verified live in Chrome: mobile logged-out header overflow (Header.jsx),
+    demo-city quick pick & ?lat=&lng= BookingForm pin (LocationDialog/ProviderCard/SearchResults/
+    ProviderPage), /provider/profile button a11y (Form.jsx/Profile.jsx), role-specific QuoteView &
+    approveQuote timeline copy, ChatPanel Hindi redaction markers, Provider Hindi hint match,
+    skip-link translation, and form name/aria-label attributes across parts.jsx/ProblemBox.jsx
+    (0 runtime console errors and 0 failed app requests; minor DevTools autofill label hints on
+    earlier multi-modal flow noted).
+[x] Roadmap tasks ticked; browser walkthrough verified above
 [x] No git commands run
 ```
 

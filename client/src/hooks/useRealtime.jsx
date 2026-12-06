@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { io } from 'socket.io-client';
 import { useAuth } from './useAuth.jsx';
+import { API_ORIGIN } from '../lib/config.js';
 
 const RealtimeContext = createContext({ socket: null, connected: false });
 
@@ -15,7 +16,8 @@ export function RealtimeProvider({ children }) {
   // Keyed on the user id: a new login gets a new connection, a profile refresh does not.
   useEffect(() => {
     if (!user) return undefined;
-    const socket = io({ withCredentials: true, transports: ['websocket', 'polling'] });
+    const opts = { withCredentials: true, transports: ['websocket', 'polling'] };
+    const socket = API_ORIGIN ? io(API_ORIGIN, opts) : io(opts);
     setState({ socket, connected: false });
     socket.on('connect', () => setState({ socket, connected: true }));
     socket.on('disconnect', async (reason) => {
