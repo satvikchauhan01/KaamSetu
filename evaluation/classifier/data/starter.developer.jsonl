@@ -1,0 +1,480 @@
+{"text":"fan is not working, makes humming sound but blades don't move","category":"electrician","lang":"en"}
+{"text":"switchboard sparking when I turn on the light","category":"electrician","lang":"en"}
+{"text":"power goes off in the bedroom every time I use the iron, mcb trips","category":"electrician","lang":"en"}
+{"text":"need a new ceiling light fitted in the hall","category":"electrician","lang":"en"}
+{"text":"half the house has no electricity, other rooms are fine","category":"electrician","lang":"en"}
+{"text":"socket in the kitchen is loose and gets hot","category":"electrician","lang":"en"}
+{"text":"install inverter wiring for 3 rooms","category":"electrician","lang":"en"}
+{"text":"tube light flickering and choke making noise","category":"electrician","lang":"en"}
+{"text":"pankha chal nahi raha, bas awaaz aa rahi hai","category":"electrician","lang":"hinglish"}
+{"text":"switch board me spark aa raha hai","category":"electrician","lang":"hinglish"}
+{"text":"bar bar MCB trip ho rahi hai, light chali jaati hai","category":"electrician","lang":"hinglish"}
+{"text":"naya fan lagwana hai bedroom me","category":"electrician","lang":"hinglish"}
+{"text":"ghar ki wiring purani ho gayi hai, check karwani hai","category":"electrician","lang":"hinglish"}
+{"text":"bijli ke meter ke paas se jalne ki smell aa rahi hai","category":"electrician","lang":"hinglish"}
+{"text":"light ka switch kharab hai, on hi nahi hota","category":"electrician","lang":"hinglish"}
+{"text":"inverter ka connection dena hai, tube light nahi jal rahi","category":"electrician","lang":"hinglish"}
+{"text":"पंखा नहीं चल रहा है, सिर्फ आवाज़ आ रही है","category":"electrician","lang":"hi"}
+{"text":"स्विच बोर्ड में चिंगारी निकल रही है","category":"electrician","lang":"hi"}
+{"text":"बार बार बिजली चली जाती है, एमसीबी गिर जाता है","category":"electrician","lang":"hi"}
+{"text":"कमरे में नई लाइट लगवानी है","category":"electrician","lang":"hi"}
+{"text":"घर की वायरिंग खराब है, कहीं करंट लग रहा है","category":"electrician","lang":"hi"}
+{"text":"सॉकेट ढीला है और गरम हो जाता है","category":"electrician","lang":"hi"}
+{"text":"ट्यूबलाइट टिमटिमा रही है","category":"electrician","lang":"hi"}
+{"text":"इन्वर्टर की फिटिंग करवानी है","category":"electrician","lang":"hi"}
+{"text":"kitchen tap is leaking non stop","category":"plumber","lang":"en"}
+{"text":"bathroom drain is blocked, water not going down","category":"plumber","lang":"en"}
+{"text":"toilet flush keeps running after use","category":"plumber","lang":"en"}
+{"text":"low water pressure in the shower","category":"plumber","lang":"en"}
+{"text":"pipe under the wash basin burst, water everywhere","category":"plumber","lang":"en"}
+{"text":"need new pipes and a connection for the bathroom geyser line","category":"plumber","lang":"en"}
+{"text":"water tank overflow pipe is broken","category":"plumber","lang":"en"}
+{"text":"sewage smell coming from the bathroom floor drain","category":"plumber","lang":"en"}
+{"text":"kitchen ka nal tapak raha hai","category":"plumber","lang":"hinglish"}
+{"text":"bathroom me paani jam ho gaya hai, nali block hai","category":"plumber","lang":"hinglish"}
+{"text":"flush tank se paani bahta rehta hai","category":"plumber","lang":"hinglish"}
+{"text":"pipe phat gaya hai, paani leak ho raha hai","category":"plumber","lang":"hinglish"}
+{"text":"washbasin ke neeche se paani tapak raha hai","category":"plumber","lang":"hinglish"}
+{"text":"tanki me paani nahi chadh raha, motor ki pipe dekhni hai","category":"plumber","lang":"hinglish"}
+{"text":"commode jam ho gaya hai","category":"plumber","lang":"hinglish"}
+{"text":"shower me paani ka pressure bahut kam hai","category":"plumber","lang":"hinglish"}
+{"text":"रसोई का नल लगातार टपक रहा है","category":"plumber","lang":"hi"}
+{"text":"बाथरूम की नाली बंद हो गई है","category":"plumber","lang":"hi"}
+{"text":"पाइप फट गया है, पानी बह रहा है","category":"plumber","lang":"hi"}
+{"text":"फ्लश का पानी रुकता नहीं है","category":"plumber","lang":"hi"}
+{"text":"छत की टंकी से पानी लीक हो रहा है","category":"plumber","lang":"hi"}
+{"text":"वॉश बेसिन के नीचे से पानी गिर रहा है","category":"plumber","lang":"hi"}
+{"text":"शौचालय जाम हो गया है","category":"plumber","lang":"hi"}
+{"text":"नल की टोंटी बदलनी है","category":"plumber","lang":"hi"}
+{"text":"wardrobe door hinge is broken","category":"carpenter","lang":"en"}
+{"text":"main door lock not closing properly, wood has swollen","category":"carpenter","lang":"en"}
+{"text":"need a new bookshelf made to fit the wall","category":"carpenter","lang":"en"}
+{"text":"bed is creaking and one leg is loose","category":"carpenter","lang":"en"}
+{"text":"drawer of the kitchen cabinet got stuck","category":"carpenter","lang":"en"}
+{"text":"fix curtain rods on two windows","category":"carpenter","lang":"en"}
+{"text":"dining chair is wobbly, joint has come apart","category":"carpenter","lang":"en"}
+{"text":"install a wooden partition in the living room","category":"carpenter","lang":"en"}
+{"text":"almari ka darwaza toot gaya hai","category":"carpenter","lang":"hinglish"}
+{"text":"darwaza band nahi ho raha, lakdi phool gayi hai","category":"carpenter","lang":"hinglish"}
+{"text":"bed ki ek taang dheeli ho gayi","category":"carpenter","lang":"hinglish"}
+{"text":"kitchen ke drawer atak gaye hain","category":"carpenter","lang":"hinglish"}
+{"text":"naya wardrobe banwana hai","category":"carpenter","lang":"hinglish"}
+{"text":"kursi hil rahi hai, joint khul gaya","category":"carpenter","lang":"hinglish"}
+{"text":"khidki ka frame kharab ho gaya hai","category":"carpenter","lang":"hinglish"}
+{"text":"parde ki rod lagwani hai","category":"carpenter","lang":"hinglish"}
+{"text":"अलमारी का दरवाज़ा टूट गया है","category":"carpenter","lang":"hi"}
+{"text":"दरवाज़ा ठीक से बंद नहीं होता, लकड़ी फूल गई है","category":"carpenter","lang":"hi"}
+{"text":"पलंग की टांग ढीली हो गई है","category":"carpenter","lang":"hi"}
+{"text":"दराज़ अटक गई है, खुलती नहीं","category":"carpenter","lang":"hi"}
+{"text":"नई लकड़ी की अलमारी बनवानी है","category":"carpenter","lang":"hi"}
+{"text":"कुर्सी का जोड़ खुल गया है","category":"carpenter","lang":"hi"}
+{"text":"खिड़की की चौखट खराब हो गई है","category":"carpenter","lang":"hi"}
+{"text":"दरवाज़े का कब्ज़ा बदलना है","category":"carpenter","lang":"hi"}
+{"text":"AC is running but not cooling at all","category":"ac_repair","lang":"en"}
+{"text":"water dripping from the indoor unit of the split AC","category":"ac_repair","lang":"en"}
+{"text":"need AC gas refilling","category":"ac_repair","lang":"en"}
+{"text":"AC making loud noise from the outdoor unit","category":"ac_repair","lang":"en"}
+{"text":"annual AC service before summer","category":"ac_repair","lang":"en"}
+{"text":"window AC trips the power when switched on","category":"ac_repair","lang":"en"}
+{"text":"install new split AC in bedroom","category":"ac_repair","lang":"en"}
+{"text":"AC remote works but compressor doesn't start","category":"ac_repair","lang":"en"}
+{"text":"AC thanda nahi kar raha","category":"ac_repair","lang":"hinglish"}
+{"text":"AC se paani tapak raha hai","category":"ac_repair","lang":"hinglish"}
+{"text":"AC me gas bharwani hai","category":"ac_repair","lang":"hinglish"}
+{"text":"AC ki servicing karwani hai garmi se pehle","category":"ac_repair","lang":"hinglish"}
+{"text":"split AC lagwana hai naye ghar me","category":"ac_repair","lang":"hinglish"}
+{"text":"AC chalu karte hi bahut awaaz karta hai","category":"ac_repair","lang":"hinglish"}
+{"text":"AC ka compressor start nahi ho raha","category":"ac_repair","lang":"hinglish"}
+{"text":"AC se badboo aa rahi hai, filter saaf karna hai","category":"ac_repair","lang":"hinglish"}
+{"text":"एसी ठंडा नहीं कर रहा है","category":"ac_repair","lang":"hi"}
+{"text":"एसी से पानी टपक रहा है","category":"ac_repair","lang":"hi"}
+{"text":"एसी में गैस भरवानी है","category":"ac_repair","lang":"hi"}
+{"text":"गर्मी से पहले एसी की सर्विस करवानी है","category":"ac_repair","lang":"hi"}
+{"text":"नया स्प्लिट एसी लगवाना है","category":"ac_repair","lang":"hi"}
+{"text":"एसी बहुत आवाज़ कर रहा है","category":"ac_repair","lang":"hi"}
+{"text":"एसी का कंप्रेसर चालू नहीं हो रहा","category":"ac_repair","lang":"hi"}
+{"text":"एसी से बदबू आ रही है","category":"ac_repair","lang":"hi"}
+{"text":"washing machine not spinning, clothes come out wet","category":"appliance_repair","lang":"en"}
+{"text":"fridge not cooling, freezer is fine","category":"appliance_repair","lang":"en"}
+{"text":"microwave turns on but does not heat food","category":"appliance_repair","lang":"en"}
+{"text":"geyser not heating water","category":"appliance_repair","lang":"en"}
+{"text":"mixer grinder motor making burning smell","category":"appliance_repair","lang":"en"}
+{"text":"washing machine showing error code and draining slowly","category":"appliance_repair","lang":"en"}
+{"text":"fridge making loud noise at night","category":"appliance_repair","lang":"en"}
+{"text":"kitchen chimney suction is very weak","category":"appliance_repair","lang":"en"}
+{"text":"washing machine ghoom nahi rahi","category":"appliance_repair","lang":"hinglish"}
+{"text":"fridge thanda nahi kar raha","category":"appliance_repair","lang":"hinglish"}
+{"text":"microwave garam nahi kar raha","category":"appliance_repair","lang":"hinglish"}
+{"text":"geyser me paani garam nahi ho raha","category":"appliance_repair","lang":"hinglish"}
+{"text":"mixer ki motor jal gayi lagta hai","category":"appliance_repair","lang":"hinglish"}
+{"text":"fridge me barf bahut jam rahi hai","category":"appliance_repair","lang":"hinglish"}
+{"text":"washing machine se paani bahar nikal raha hai","category":"appliance_repair","lang":"hinglish"}
+{"text":"chimney ki suction kam ho gayi hai","category":"appliance_repair","lang":"hinglish"}
+{"text":"वॉशिंग मशीन घूम नहीं रही है","category":"appliance_repair","lang":"hi"}
+{"text":"फ्रिज ठंडा नहीं कर रहा","category":"appliance_repair","lang":"hi"}
+{"text":"माइक्रोवेव खाना गरम नहीं करता","category":"appliance_repair","lang":"hi"}
+{"text":"गीज़र में पानी गरम नहीं हो रहा","category":"appliance_repair","lang":"hi"}
+{"text":"मिक्सर की मोटर से जलने की गंध आ रही है","category":"appliance_repair","lang":"hi"}
+{"text":"फ्रिज बहुत आवाज़ करता है","category":"appliance_repair","lang":"hi"}
+{"text":"वॉशिंग मशीन से पानी लीक हो रहा है","category":"appliance_repair","lang":"hi"}
+{"text":"चिमनी का सक्शन कमज़ोर है","category":"appliance_repair","lang":"hi"}
+{"text":"need the whole 2BHK painted before Diwali","category":"painter","lang":"en"}
+{"text":"walls have damp patches and paint is peeling","category":"painter","lang":"en"}
+{"text":"repaint the main gate and window grills","category":"painter","lang":"en"}
+{"text":"texture paint on one bedroom wall","category":"painter","lang":"en"}
+{"text":"ceiling has cracks, need putty and paint","category":"painter","lang":"en"}
+{"text":"waterproofing and painting of the terrace wall","category":"painter","lang":"en"}
+{"text":"kids drew on the walls, need touch up painting","category":"painter","lang":"en"}
+{"text":"exterior painting of a small house","category":"painter","lang":"en"}
+{"text":"pura ghar paint karwana hai Diwali se pehle","category":"painter","lang":"hinglish"}
+{"text":"deewar pe seelan hai, paint utar raha hai","category":"painter","lang":"hinglish"}
+{"text":"gate aur grill pe paint karwana hai","category":"painter","lang":"hinglish"}
+{"text":"ek deewar pe texture paint chahiye","category":"painter","lang":"hinglish"}
+{"text":"chhat me daraar hai, putty aur paint karna hai","category":"painter","lang":"hinglish"}
+{"text":"bacchon ne deewar gandi kar di, touch up chahiye","category":"painter","lang":"hinglish"}
+{"text":"bahar ki deewar ka rang karwana hai","category":"painter","lang":"hinglish"}
+{"text":"kamre ka rang badalna hai","category":"painter","lang":"hinglish"}
+{"text":"पूरे घर की पुताई करवानी है","category":"painter","lang":"hi"}
+{"text":"दीवार पर सीलन है, पेंट उतर रहा है","category":"painter","lang":"hi"}
+{"text":"गेट और ग्रिल पर पेंट करवाना है","category":"painter","lang":"hi"}
+{"text":"एक दीवार पर टेक्सचर पेंट चाहिए","category":"painter","lang":"hi"}
+{"text":"छत में दरार है, पुट्टी और पेंट करना है","category":"painter","lang":"hi"}
+{"text":"कमरे का रंग बदलवाना है","category":"painter","lang":"hi"}
+{"text":"बाहर की दीवारों पर रंग करवाना है","category":"painter","lang":"hi"}
+{"text":"दिवाली से पहले रंगाई पुताई करवानी है","category":"painter","lang":"hi"}
+{"text":"deep cleaning of the full flat before moving in","category":"home_cleaning","lang":"en"}
+{"text":"kitchen is very greasy, need deep cleaning","category":"home_cleaning","lang":"en"}
+{"text":"bathroom tiles have hard water stains","category":"home_cleaning","lang":"en"}
+{"text":"sofa and carpet shampoo cleaning","category":"home_cleaning","lang":"en"}
+{"text":"after party cleanup of the house","category":"home_cleaning","lang":"en"}
+{"text":"clean windows and balcony glass","category":"home_cleaning","lang":"en"}
+{"text":"move out cleaning for a 1BHK","category":"home_cleaning","lang":"en"}
+{"text":"mattress cleaning, kids spilled juice","category":"home_cleaning","lang":"en"}
+{"text":"pure ghar ki deep cleaning karwani hai","category":"home_cleaning","lang":"hinglish"}
+{"text":"kitchen bahut chipchipa ho gaya hai, safai chahiye","category":"home_cleaning","lang":"hinglish"}
+{"text":"bathroom ki tiles pe daag hai","category":"home_cleaning","lang":"hinglish"}
+{"text":"sofa ki safai karwani hai","category":"home_cleaning","lang":"hinglish"}
+{"text":"shift hone se pehle flat saaf karwana hai","category":"home_cleaning","lang":"hinglish"}
+{"text":"khidki aur balcony ke sheeshe saaf karne hain","category":"home_cleaning","lang":"hinglish"}
+{"text":"party ke baad ghar ki safai","category":"home_cleaning","lang":"hinglish"}
+{"text":"carpet dhulwana hai","category":"home_cleaning","lang":"hinglish"}
+{"text":"पूरे घर की गहरी सफाई करवानी है","category":"home_cleaning","lang":"hi"}
+{"text":"रसोई बहुत चिकनी हो गई है, सफाई चाहिए","category":"home_cleaning","lang":"hi"}
+{"text":"बाथरूम की टाइलों पर दाग हैं","category":"home_cleaning","lang":"hi"}
+{"text":"सोफे की सफाई करवानी है","category":"home_cleaning","lang":"hi"}
+{"text":"नए घर में जाने से पहले सफाई","category":"home_cleaning","lang":"hi"}
+{"text":"खिड़कियों के शीशे साफ करवाने हैं","category":"home_cleaning","lang":"hi"}
+{"text":"कालीन की धुलाई करवानी है","category":"home_cleaning","lang":"hi"}
+{"text":"गद्दे की सफाई करवानी है","category":"home_cleaning","lang":"hi"}
+{"text":"cockroaches everywhere in the kitchen","category":"pest_control","lang":"en"}
+{"text":"termites eating the wooden door frame","category":"pest_control","lang":"en"}
+{"text":"bed bugs in the mattress, getting bitten at night","category":"pest_control","lang":"en"}
+{"text":"rats in the store room","category":"pest_control","lang":"en"}
+{"text":"too many mosquitoes, need treatment for the house","category":"pest_control","lang":"en"}
+{"text":"ants coming out of the wall cracks","category":"pest_control","lang":"en"}
+{"text":"lizards and spiders in every room","category":"pest_control","lang":"en"}
+{"text":"general pest control for a 3BHK","category":"pest_control","lang":"en"}
+{"text":"kitchen me bahut cockroach ho gaye hain","category":"pest_control","lang":"hinglish"}
+{"text":"deemak lag gayi hai darwaze me","category":"pest_control","lang":"hinglish"}
+{"text":"bistar me khatmal hain, raat ko kaat rahe hain","category":"pest_control","lang":"hinglish"}
+{"text":"store room me chuhe aa gaye hain","category":"pest_control","lang":"hinglish"}
+{"text":"ghar me machhar bahut hain","category":"pest_control","lang":"hinglish"}
+{"text":"deewar ki daraar se cheentiyan nikal rahi hain","category":"pest_control","lang":"hinglish"}
+{"text":"pest control karwana hai pure ghar ka","category":"pest_control","lang":"hinglish"}
+{"text":"chhipkali bahut hain ghar me","category":"pest_control","lang":"hinglish"}
+{"text":"रसोई में बहुत कॉकरोच हैं","category":"pest_control","lang":"hi"}
+{"text":"लकड़ी के दरवाज़े में दीमक लग गई है","category":"pest_control","lang":"hi"}
+{"text":"बिस्तर में खटमल हैं","category":"pest_control","lang":"hi"}
+{"text":"स्टोर रूम में चूहे आ गए हैं","category":"pest_control","lang":"hi"}
+{"text":"घर में बहुत मच्छर हैं","category":"pest_control","lang":"hi"}
+{"text":"दीवार से चींटियाँ निकल रही हैं","category":"pest_control","lang":"hi"}
+{"text":"पूरे घर का पेस्ट कंट्रोल करवाना है","category":"pest_control","lang":"hi"}
+{"text":"घर में छिपकलियाँ बहुत हैं","category":"pest_control","lang":"hi"}
+{"text":"haircut at home for my father","category":"salon_at_home","lang":"en"}
+{"text":"need facial and waxing at home","category":"salon_at_home","lang":"en"}
+{"text":"bridal makeup at home for a wedding","category":"salon_at_home","lang":"en"}
+{"text":"manicure and pedicure at home","category":"salon_at_home","lang":"en"}
+{"text":"hair colour for my mother at home","category":"salon_at_home","lang":"en"}
+{"text":"kids haircut, they don't like the salon","category":"salon_at_home","lang":"en"}
+{"text":"threading and cleanup this weekend","category":"salon_at_home","lang":"en"}
+{"text":"head massage and hair spa at home","category":"salon_at_home","lang":"en"}
+{"text":"ghar pe baal katwane hain","category":"salon_at_home","lang":"hinglish"}
+{"text":"facial aur waxing ghar pe chahiye","category":"salon_at_home","lang":"hinglish"}
+{"text":"shaadi ke liye makeup ghar pe karwana hai","category":"salon_at_home","lang":"hinglish"}
+{"text":"manicure pedicure ghar pe","category":"salon_at_home","lang":"hinglish"}
+{"text":"mummy ke baal colour karne hain","category":"salon_at_home","lang":"hinglish"}
+{"text":"bacchon ki haircut ghar pe","category":"salon_at_home","lang":"hinglish"}
+{"text":"eyebrow threading aur cleanup","category":"salon_at_home","lang":"hinglish"}
+{"text":"sar ki maalish aur hair spa","category":"salon_at_home","lang":"hinglish"}
+{"text":"घर पर बाल कटवाने हैं","category":"salon_at_home","lang":"hi"}
+{"text":"घर पर फेशियल और वैक्सिंग करवानी है","category":"salon_at_home","lang":"hi"}
+{"text":"शादी के लिए घर पर मेकअप","category":"salon_at_home","lang":"hi"}
+{"text":"घर पर मैनीक्योर पेडीक्योर","category":"salon_at_home","lang":"hi"}
+{"text":"माँ के बालों में रंग करवाना है","category":"salon_at_home","lang":"hi"}
+{"text":"बच्चों के बाल घर पर कटवाने हैं","category":"salon_at_home","lang":"hi"}
+{"text":"आइब्रो और फेस क्लीनअप","category":"salon_at_home","lang":"hi"}
+{"text":"सिर की मालिश और हेयर स्पा","category":"salon_at_home","lang":"hi"}
+{"text":"RO water purifier not giving water","category":"ro_service","lang":"en"}
+{"text":"RO water tastes salty, need filter change","category":"ro_service","lang":"en"}
+{"text":"water purifier leaking from the bottom","category":"ro_service","lang":"en"}
+{"text":"install a new RO on the kitchen wall","category":"ro_service","lang":"en"}
+{"text":"RO making noise but tank not filling","category":"ro_service","lang":"en"}
+{"text":"yearly service and membrane change for the purifier","category":"ro_service","lang":"en"}
+{"text":"purifier showing red light, UV lamp not working","category":"ro_service","lang":"en"}
+{"text":"RO wastes too much water","category":"ro_service","lang":"en"}
+{"text":"RO se paani nahi aa raha","category":"ro_service","lang":"hinglish"}
+{"text":"RO ka paani khara lag raha hai, filter badalna hai","category":"ro_service","lang":"hinglish"}
+{"text":"water purifier ke neeche se paani leak ho raha hai","category":"ro_service","lang":"hinglish"}
+{"text":"naya RO lagwana hai kitchen me","category":"ro_service","lang":"hinglish"}
+{"text":"RO ki tanki nahi bhar rahi","category":"ro_service","lang":"hinglish"}
+{"text":"purifier ki servicing karwani hai","category":"ro_service","lang":"hinglish"}
+{"text":"RO me red light jal rahi hai","category":"ro_service","lang":"hinglish"}
+{"text":"RO ka membrane badalna hai","category":"ro_service","lang":"hinglish"}
+{"text":"आरओ से पानी नहीं आ रहा","category":"ro_service","lang":"hi"}
+{"text":"आरओ का पानी खारा लग रहा है","category":"ro_service","lang":"hi"}
+{"text":"वाटर प्यूरीफायर से पानी लीक हो रहा है","category":"ro_service","lang":"hi"}
+{"text":"नया आरओ लगवाना है","category":"ro_service","lang":"hi"}
+{"text":"आरओ की टंकी नहीं भर रही","category":"ro_service","lang":"hi"}
+{"text":"प्यूरीफायर की सर्विस करवानी है","category":"ro_service","lang":"hi"}
+{"text":"आरओ में लाल बत्ती जल रही है","category":"ro_service","lang":"hi"}
+{"text":"आरओ का फिल्टर बदलवाना है","category":"ro_service","lang":"hi"}
+{"text":"the doorbell stopped ringing, maybe a wiring problem","category":"electrician","lang":"en"}
+{"text":"fan regulator is broken, fan runs only at full speed","category":"electrician","lang":"en"}
+{"text":"getting a small shock when touching the switch near the fridge","category":"electrician","lang":"en"}
+{"text":"need two extra plug points in the study room","category":"electrician","lang":"en"}
+{"text":"all lights in the house dim when the water motor starts","category":"electrician","lang":"en"}
+{"text":"burning smell from the switch near the bed","category":"electrician","lang":"en"}
+{"text":"install a new exhaust fan in the kitchen","category":"electrician","lang":"en"}
+{"text":"the main switch keeps tripping during rain","category":"electrician","lang":"en"}
+{"text":"ghanti nahi baj rahi, doorbell ki wiring dekhni hai","category":"electrician","lang":"hinglish"}
+{"text":"fan ka regulator kharab hai, speed kam nahi hoti","category":"electrician","lang":"hinglish"}
+{"text":"switch chhoone pe halka current lagta hai","category":"electrician","lang":"hinglish"}
+{"text":"study room me do naye plug point chahiye","category":"electrician","lang":"hinglish"}
+{"text":"motor chalu hote hi saari light dim ho jaati hai","category":"electrician","lang":"hinglish"}
+{"text":"bed ke paas wale switch se jalne ki badboo aa rahi hai","category":"electrician","lang":"hinglish"}
+{"text":"kitchen me exhaust fan lagwana hai","category":"electrician","lang":"hinglish"}
+{"text":"baarish me main switch baar baar trip hota hai","category":"electrician","lang":"hinglish"}
+{"text":"दरवाज़े की घंटी नहीं बज रही, तार देखना है","category":"electrician","lang":"hi"}
+{"text":"पंखे का रेगुलेटर खराब है","category":"electrician","lang":"hi"}
+{"text":"स्विच छूने पर हल्का करंट लगता है","category":"electrician","lang":"hi"}
+{"text":"पढ़ाई के कमरे में दो नए प्लग पॉइंट चाहिए","category":"electrician","lang":"hi"}
+{"text":"मोटर चलते ही सारी बत्तियाँ धीमी हो जाती हैं","category":"electrician","lang":"hi"}
+{"text":"बिस्तर के पास वाले स्विच से जलने की बदबू","category":"electrician","lang":"hi"}
+{"text":"रसोई में एग्ज़ॉस्ट फैन लगवाना है","category":"electrician","lang":"hi"}
+{"text":"बारिश में मेन स्विच बार बार गिर जाता है","category":"electrician","lang":"hi"}
+{"text":"water is seeping from the bathroom wall behind the tap","category":"plumber","lang":"en"}
+{"text":"kitchen sink is clogged and smells bad","category":"plumber","lang":"en"}
+{"text":"need a new wash basin installed","category":"plumber","lang":"en"}
+{"text":"overhead tank float valve is broken, water keeps overflowing","category":"plumber","lang":"en"}
+{"text":"western toilet seat is loose and leaking at the base","category":"plumber","lang":"en"}
+{"text":"hot and cold mixer in the shower is dripping","category":"plumber","lang":"en"}
+{"text":"water motor pipe joint is leaking","category":"plumber","lang":"en"}
+{"text":"drain water coming back up in the balcony","category":"plumber","lang":"en"}
+{"text":"bathroom ki deewar se paani rees raha hai","category":"plumber","lang":"hinglish"}
+{"text":"kitchen ka sink jam hai, badboo aa rahi hai","category":"plumber","lang":"hinglish"}
+{"text":"naya wash basin lagwana hai","category":"plumber","lang":"hinglish"}
+{"text":"tanki ka float valve kharab hai, paani overflow ho raha hai","category":"plumber","lang":"hinglish"}
+{"text":"toilet seat hil rahi hai aur neeche se paani aata hai","category":"plumber","lang":"hinglish"}
+{"text":"shower ka mixer tapak raha hai","category":"plumber","lang":"hinglish"}
+{"text":"motor ki pipe ka joint leak kar raha hai","category":"plumber","lang":"hinglish"}
+{"text":"balcony ki nali se paani wapas aa raha hai","category":"plumber","lang":"hinglish"}
+{"text":"बाथरूम की दीवार से पानी रिस रहा है","category":"plumber","lang":"hi"}
+{"text":"रसोई का सिंक जाम है, बदबू आ रही है","category":"plumber","lang":"hi"}
+{"text":"नया वॉश बेसिन लगवाना है","category":"plumber","lang":"hi"}
+{"text":"टंकी का वाल्व खराब है, पानी ऊपर से बहता है","category":"plumber","lang":"hi"}
+{"text":"टॉयलेट सीट हिल रही है और नीचे से पानी आता है","category":"plumber","lang":"hi"}
+{"text":"शावर का मिक्सर टपकता रहता है","category":"plumber","lang":"hi"}
+{"text":"मोटर की पाइप का जोड़ लीक कर रहा है","category":"plumber","lang":"hi"}
+{"text":"बालकनी की नाली से पानी वापस आ रहा है","category":"plumber","lang":"hi"}
+{"text":"sliding wardrobe door has come off its track","category":"carpenter","lang":"en"}
+{"text":"need a TV unit made for the living room","category":"carpenter","lang":"en"}
+{"text":"kitchen cabinet shutter is hanging loose","category":"carpenter","lang":"en"}
+{"text":"door is scraping the floor, needs planing","category":"carpenter","lang":"en"}
+{"text":"fix a new lock on the bedroom door","category":"carpenter","lang":"en"}
+{"text":"study table drawer handle broke","category":"carpenter","lang":"en"}
+{"text":"make a shoe rack near the main door","category":"carpenter","lang":"en"}
+{"text":"old sofa frame is broken, wood needs repair","category":"carpenter","lang":"en"}
+{"text":"sliding almari ka darwaza track se nikal gaya","category":"carpenter","lang":"hinglish"}
+{"text":"hall ke liye TV unit banwana hai","category":"carpenter","lang":"hinglish"}
+{"text":"kitchen cabinet ka shutter latak gaya hai","category":"carpenter","lang":"hinglish"}
+{"text":"darwaza zameen pe ghis raha hai, randa lagana hai","category":"carpenter","lang":"hinglish"}
+{"text":"bedroom ke darwaze pe naya lock lagwana hai","category":"carpenter","lang":"hinglish"}
+{"text":"table ki drawer ka handle toot gaya","category":"carpenter","lang":"hinglish"}
+{"text":"main door ke paas shoe rack banwana hai","category":"carpenter","lang":"hinglish"}
+{"text":"sofa ka lakdi ka frame toot gaya hai","category":"carpenter","lang":"hinglish"}
+{"text":"स्लाइडिंग अलमारी का दरवाज़ा पटरी से उतर गया","category":"carpenter","lang":"hi"}
+{"text":"बैठक के लिए टीवी यूनिट बनवानी है","category":"carpenter","lang":"hi"}
+{"text":"रसोई की कैबिनेट का पल्ला लटक गया है","category":"carpenter","lang":"hi"}
+{"text":"दरवाज़ा फर्श पर घिस रहा है, रंदा लगाना है","category":"carpenter","lang":"hi"}
+{"text":"कमरे के दरवाज़े पर नया ताला लगवाना है","category":"carpenter","lang":"hi"}
+{"text":"मेज़ की दराज़ का हैंडल टूट गया","category":"carpenter","lang":"hi"}
+{"text":"मुख्य दरवाज़े के पास जूतों की रैक बनवानी है","category":"carpenter","lang":"hi"}
+{"text":"सोफे का लकड़ी का ढांचा टूट गया है","category":"carpenter","lang":"hi"}
+{"text":"AC blowing warm air since yesterday","category":"ac_repair","lang":"en"}
+{"text":"ice forming on the AC indoor coil","category":"ac_repair","lang":"en"}
+{"text":"uninstall the AC and fit it in the new flat","category":"ac_repair","lang":"en"}
+{"text":"AC stops by itself after ten minutes","category":"ac_repair","lang":"en"}
+{"text":"error code showing on the split AC display","category":"ac_repair","lang":"en"}
+{"text":"AC outdoor fan not spinning","category":"ac_repair","lang":"en"}
+{"text":"jet wash service for two split ACs","category":"ac_repair","lang":"en"}
+{"text":"air conditioner smells musty when switched on","category":"ac_repair","lang":"en"}
+{"text":"kal se AC garam hawa de raha hai","category":"ac_repair","lang":"hinglish"}
+{"text":"AC ke andar barf jam rahi hai","category":"ac_repair","lang":"hinglish"}
+{"text":"AC nikalwa ke naye flat me lagwana hai","category":"ac_repair","lang":"hinglish"}
+{"text":"AC das minute baad apne aap band ho jata hai","category":"ac_repair","lang":"hinglish"}
+{"text":"split AC pe error code aa raha hai","category":"ac_repair","lang":"hinglish"}
+{"text":"AC ka outdoor ka pankha nahi ghoom raha","category":"ac_repair","lang":"hinglish"}
+{"text":"do split AC ki jet servicing karwani hai","category":"ac_repair","lang":"hinglish"}
+{"text":"AC chalate hi seelan jaisi smell aati hai","category":"ac_repair","lang":"hinglish"}
+{"text":"कल से एसी गरम हवा दे रहा है","category":"ac_repair","lang":"hi"}
+{"text":"एसी के अंदर बर्फ जम रही है","category":"ac_repair","lang":"hi"}
+{"text":"एसी निकलवाकर नए फ्लैट में लगवाना है","category":"ac_repair","lang":"hi"}
+{"text":"एसी दस मिनट बाद अपने आप बंद हो जाता है","category":"ac_repair","lang":"hi"}
+{"text":"स्प्लिट एसी पर एरर कोड आ रहा है","category":"ac_repair","lang":"hi"}
+{"text":"एसी के बाहर वाले यूनिट का पंखा नहीं घूम रहा","category":"ac_repair","lang":"hi"}
+{"text":"दो एसी की जेट सर्विस करवानी है","category":"ac_repair","lang":"hi"}
+{"text":"एयर कंडीशनर चलाते ही सीलन की गंध आती है","category":"ac_repair","lang":"hi"}
+{"text":"front load washing machine door won't open","category":"appliance_repair","lang":"en"}
+{"text":"refrigerator light is on but nothing inside is cold","category":"appliance_repair","lang":"en"}
+{"text":"instant geyser is leaking from the bottom","category":"appliance_repair","lang":"en"}
+{"text":"induction cooktop shows an error and switches off","category":"appliance_repair","lang":"en"}
+{"text":"dishwasher not draining water","category":"appliance_repair","lang":"en"}
+{"text":"OTG oven not heating evenly","category":"appliance_repair","lang":"en"}
+{"text":"fridge door gasket is torn","category":"appliance_repair","lang":"en"}
+{"text":"top load washer making banging noise during spin","category":"appliance_repair","lang":"en"}
+{"text":"washing machine ka darwaza nahi khul raha","category":"appliance_repair","lang":"hinglish"}
+{"text":"fridge ki light jal rahi hai par thanda nahi hai","category":"appliance_repair","lang":"hinglish"}
+{"text":"geyser neeche se tapak raha hai","category":"appliance_repair","lang":"hinglish"}
+{"text":"induction chulha error dikha ke band ho jata hai","category":"appliance_repair","lang":"hinglish"}
+{"text":"dishwasher se paani nahi nikal raha","category":"appliance_repair","lang":"hinglish"}
+{"text":"oven barabar garam nahi karta","category":"appliance_repair","lang":"hinglish"}
+{"text":"fridge ke darwaze ki rubber phat gayi","category":"appliance_repair","lang":"hinglish"}
+{"text":"washing machine spin pe bahut zor se awaaz karti hai","category":"appliance_repair","lang":"hinglish"}
+{"text":"वॉशिंग मशीन का दरवाज़ा नहीं खुल रहा","category":"appliance_repair","lang":"hi"}
+{"text":"फ्रिज की बत्ती जलती है पर ठंडा नहीं होता","category":"appliance_repair","lang":"hi"}
+{"text":"गीज़र नीचे से टपक रहा है","category":"appliance_repair","lang":"hi"}
+{"text":"इंडक्शन चूल्हा एरर दिखाकर बंद हो जाता है","category":"appliance_repair","lang":"hi"}
+{"text":"डिशवॉशर से पानी नहीं निकल रहा","category":"appliance_repair","lang":"hi"}
+{"text":"ओवन ठीक से गरम नहीं करता","category":"appliance_repair","lang":"hi"}
+{"text":"फ्रिज के दरवाज़े की रबर फट गई है","category":"appliance_repair","lang":"hi"}
+{"text":"वॉशिंग मशीन घुमाते समय ज़ोर से आवाज़ करती है","category":"appliance_repair","lang":"hi"}
+{"text":"repaint the kids room in a light blue colour","category":"painter","lang":"en"}
+{"text":"wooden doors need polish and varnish","category":"painter","lang":"en"}
+{"text":"fresh coat of paint for the office cabin","category":"painter","lang":"en"}
+{"text":"white salty patches coming out on the wall","category":"painter","lang":"en"}
+{"text":"wall paint is cracking near the window","category":"painter","lang":"en"}
+{"text":"enamel paint for the balcony railing","category":"painter","lang":"en"}
+{"text":"need a quote for painting a 3BHK interior","category":"painter","lang":"en"}
+{"text":"stencil design on the living room wall","category":"painter","lang":"en"}
+{"text":"bacchon ke kamre me halka neela rang karwana hai","category":"painter","lang":"hinglish"}
+{"text":"lakdi ke darwazon pe polish karwani hai","category":"painter","lang":"hinglish"}
+{"text":"office cabin me naya paint chahiye","category":"painter","lang":"hinglish"}
+{"text":"deewar pe safed namak jaise dhabbe aa rahe hain","category":"painter","lang":"hinglish"}
+{"text":"khidki ke paas paint me daraar aa gayi","category":"painter","lang":"hinglish"}
+{"text":"balcony ki railing pe enamel paint karna hai","category":"painter","lang":"hinglish"}
+{"text":"3BHK ke andar paint ka rate batao","category":"painter","lang":"hinglish"}
+{"text":"hall ki deewar pe stencil design chahiye","category":"painter","lang":"hinglish"}
+{"text":"बच्चों के कमरे में हल्का नीला रंग करवाना है","category":"painter","lang":"hi"}
+{"text":"लकड़ी के दरवाज़ों पर पॉलिश करवानी है","category":"painter","lang":"hi"}
+{"text":"दफ्तर के केबिन में नया पेंट चाहिए","category":"painter","lang":"hi"}
+{"text":"दीवार पर सफेद नमक जैसे धब्बे आ रहे हैं","category":"painter","lang":"hi"}
+{"text":"खिड़की के पास पेंट में दरारें आ गई हैं","category":"painter","lang":"hi"}
+{"text":"बालकनी की रेलिंग पर इनेमल पेंट करना है","category":"painter","lang":"hi"}
+{"text":"तीन कमरों के फ्लैट की पेंटिंग का खर्चा बताइए","category":"painter","lang":"hi"}
+{"text":"बैठक की दीवार पर स्टेंसिल डिज़ाइन चाहिए","category":"painter","lang":"hi"}
+{"text":"full home cleaning after renovation dust","category":"home_cleaning","lang":"en"}
+{"text":"clean the inside of the fridge and microwave","category":"home_cleaning","lang":"en"}
+{"text":"bathroom cleaning with descaling of taps","category":"home_cleaning","lang":"en"}
+{"text":"degreasing the chimney and kitchen tiles","category":"home_cleaning","lang":"en"}
+{"text":"weekly cleaning for an office floor","category":"home_cleaning","lang":"en"}
+{"text":"curtains and blinds cleaned at home","category":"home_cleaning","lang":"en"}
+{"text":"balcony full of pigeon droppings, need cleaning","category":"home_cleaning","lang":"en"}
+{"text":"water tank cleaning on the terrace","category":"home_cleaning","lang":"en"}
+{"text":"renovation ke baad pure ghar me dhool hai, safai chahiye","category":"home_cleaning","lang":"hinglish"}
+{"text":"fridge aur microwave andar se saaf karwana hai","category":"home_cleaning","lang":"hinglish"}
+{"text":"bathroom ki safai, nal pe jang laga hai","category":"home_cleaning","lang":"hinglish"}
+{"text":"chimney aur kitchen tiles ki chiknai hatani hai","category":"home_cleaning","lang":"hinglish"}
+{"text":"office ki weekly safai ke liye banda chahiye","category":"home_cleaning","lang":"hinglish"}
+{"text":"parde aur blinds ghar pe dhulwane hain","category":"home_cleaning","lang":"hinglish"}
+{"text":"balcony me kabootar ki gandagi saaf karni hai","category":"home_cleaning","lang":"hinglish"}
+{"text":"chhat ki paani ki tanki saaf karwani hai","category":"home_cleaning","lang":"hinglish"}
+{"text":"मरम्मत के बाद पूरे घर में धूल है, सफाई चाहिए","category":"home_cleaning","lang":"hi"}
+{"text":"फ्रिज और माइक्रोवेव अंदर से साफ करवाने हैं","category":"home_cleaning","lang":"hi"}
+{"text":"बाथरूम की सफाई, नल पर जंग लगा है","category":"home_cleaning","lang":"hi"}
+{"text":"चिमनी और रसोई की टाइलों की चिकनाई हटानी है","category":"home_cleaning","lang":"hi"}
+{"text":"दफ्तर की हफ्ते में एक बार सफाई","category":"home_cleaning","lang":"hi"}
+{"text":"पर्दे घर पर ही धुलवाने हैं","category":"home_cleaning","lang":"hi"}
+{"text":"बालकनी में कबूतरों की गंदगी साफ करनी है","category":"home_cleaning","lang":"hi"}
+{"text":"छत की पानी की टंकी साफ करवानी है","category":"home_cleaning","lang":"hi"}
+{"text":"small black ants in the sugar container","category":"pest_control","lang":"en"}
+{"text":"silverfish eating books in the cupboard","category":"pest_control","lang":"en"}
+{"text":"wood dust falling from the wardrobe, maybe termites","category":"pest_control","lang":"en"}
+{"text":"rodent problem in the car parking","category":"pest_control","lang":"en"}
+{"text":"flies everywhere near the dustbin","category":"pest_control","lang":"en"}
+{"text":"honey bee hive on the balcony","category":"pest_control","lang":"en"}
+{"text":"fleas from the dog in the carpet","category":"pest_control","lang":"en"}
+{"text":"anti termite treatment before shifting","category":"pest_control","lang":"en"}
+{"text":"cheeni ke dabbe me kaali cheentiyan","category":"pest_control","lang":"hinglish"}
+{"text":"almari me kitabon ko keede kha rahe hain","category":"pest_control","lang":"hinglish"}
+{"text":"almari se lakdi ka burada gir raha hai, deemak lagti hai","category":"pest_control","lang":"hinglish"}
+{"text":"parking me chuhon ka aatank hai","category":"pest_control","lang":"hinglish"}
+{"text":"kooday daan ke paas bahut makkhiyan hain","category":"pest_control","lang":"hinglish"}
+{"text":"balcony pe madhumakhi ka chhatta hai","category":"pest_control","lang":"hinglish"}
+{"text":"kutte ke kaaran carpet me pissu ho gaye","category":"pest_control","lang":"hinglish"}
+{"text":"shift hone se pehle deemak ka treatment","category":"pest_control","lang":"hinglish"}
+{"text":"चीनी के डिब्बे में काली चींटियाँ","category":"pest_control","lang":"hi"}
+{"text":"अलमारी में किताबों को कीड़े खा रहे हैं","category":"pest_control","lang":"hi"}
+{"text":"अलमारी से लकड़ी का बुरादा गिर रहा है, दीमक लगती है","category":"pest_control","lang":"hi"}
+{"text":"पार्किंग में चूहों का आतंक है","category":"pest_control","lang":"hi"}
+{"text":"कूड़ेदान के पास बहुत मक्खियाँ हैं","category":"pest_control","lang":"hi"}
+{"text":"बालकनी में मधुमक्खी का छत्ता है","category":"pest_control","lang":"hi"}
+{"text":"कुत्ते की वजह से कालीन में पिस्सू हो गए","category":"pest_control","lang":"hi"}
+{"text":"शिफ्ट होने से पहले दीमक का ट्रीटमेंट","category":"pest_control","lang":"hi"}
+{"text":"party makeup and hairstyle at home this evening","category":"salon_at_home","lang":"en"}
+{"text":"beard trim and shave at home","category":"salon_at_home","lang":"en"}
+{"text":"mehendi for a function at home","category":"salon_at_home","lang":"en"}
+{"text":"keratin treatment for frizzy hair","category":"salon_at_home","lang":"en"}
+{"text":"full body waxing appointment at home","category":"salon_at_home","lang":"en"}
+{"text":"nail extensions and nail art","category":"salon_at_home","lang":"en"}
+{"text":"haircut for an elderly person who cannot go out","category":"salon_at_home","lang":"en"}
+{"text":"de-tan pack and bleach at home","category":"salon_at_home","lang":"en"}
+{"text":"aaj shaam party makeup aur hairstyle ghar pe","category":"salon_at_home","lang":"hinglish"}
+{"text":"dadhi trim aur shave ghar pe karwani hai","category":"salon_at_home","lang":"hinglish"}
+{"text":"function ke liye ghar pe mehendi lagwani hai","category":"salon_at_home","lang":"hinglish"}
+{"text":"baal bahut rukhe hain, keratin karwana hai","category":"salon_at_home","lang":"hinglish"}
+{"text":"full body waxing ghar pe","category":"salon_at_home","lang":"hinglish"}
+{"text":"nail extension aur nail art karwana hai","category":"salon_at_home","lang":"hinglish"}
+{"text":"dadaji bahar nahi ja sakte, ghar pe haircut chahiye","category":"salon_at_home","lang":"hinglish"}
+{"text":"de tan aur bleach ghar pe","category":"salon_at_home","lang":"hinglish"}
+{"text":"आज शाम पार्टी मेकअप और हेयरस्टाइल घर पर","category":"salon_at_home","lang":"hi"}
+{"text":"दाढ़ी ट्रिम और शेव घर पर","category":"salon_at_home","lang":"hi"}
+{"text":"समारोह के लिए घर पर मेहंदी लगवानी है","category":"salon_at_home","lang":"hi"}
+{"text":"बाल बहुत रूखे हैं, केराटिन करवाना है","category":"salon_at_home","lang":"hi"}
+{"text":"पूरे शरीर की वैक्सिंग घर पर","category":"salon_at_home","lang":"hi"}
+{"text":"नेल एक्सटेंशन और नेल आर्ट","category":"salon_at_home","lang":"hi"}
+{"text":"दादाजी बाहर नहीं जा सकते, घर पर बाल काटने हैं","category":"salon_at_home","lang":"hi"}
+{"text":"डी टैन और ब्लीच घर पर","category":"salon_at_home","lang":"hi"}
+{"text":"purifier water has a bad smell","category":"ro_service","lang":"en"}
+{"text":"RO motor running continuously and not stopping","category":"ro_service","lang":"en"}
+{"text":"water flow from the purifier tap is very slow","category":"ro_service","lang":"en"}
+{"text":"shift the RO to the new house and reinstall it","category":"ro_service","lang":"en"}
+{"text":"TDS of purified water is too high","category":"ro_service","lang":"en"}
+{"text":"purifier tank has green algae inside","category":"ro_service","lang":"en"}
+{"text":"RO not starting after a power cut","category":"ro_service","lang":"en"}
+{"text":"annual maintenance contract for the water purifier","category":"ro_service","lang":"en"}
+{"text":"purifier ke paani me badboo aa rahi hai","category":"ro_service","lang":"hinglish"}
+{"text":"RO ki motor band hi nahi hoti","category":"ro_service","lang":"hinglish"}
+{"text":"purifier ki tonti se paani bahut dheere aata hai","category":"ro_service","lang":"hinglish"}
+{"text":"RO naye ghar me shift karke lagwana hai","category":"ro_service","lang":"hinglish"}
+{"text":"RO ke paani ka TDS bahut zyada hai","category":"ro_service","lang":"hinglish"}
+{"text":"purifier ki tanki me hari kaai jam gayi","category":"ro_service","lang":"hinglish"}
+{"text":"light jaane ke baad RO chalu nahi ho raha","category":"ro_service","lang":"hinglish"}
+{"text":"water purifier ka saal bhar ka AMC chahiye","category":"ro_service","lang":"hinglish"}
+{"text":"प्यूरीफायर के पानी में बदबू आ रही है","category":"ro_service","lang":"hi"}
+{"text":"आरओ की मोटर बंद ही नहीं होती","category":"ro_service","lang":"hi"}
+{"text":"प्यूरीफायर की टोंटी से पानी बहुत धीरे आता है","category":"ro_service","lang":"hi"}
+{"text":"आरओ को नए घर में शिफ्ट करके लगवाना है","category":"ro_service","lang":"hi"}
+{"text":"आरओ के पानी का टीडीएस बहुत ज़्यादा है","category":"ro_service","lang":"hi"}
+{"text":"प्यूरीफायर की टंकी में हरी काई जम गई","category":"ro_service","lang":"hi"}
+{"text":"बिजली जाने के बाद आरओ चालू नहीं हो रहा","category":"ro_service","lang":"hi"}
+{"text":"वाटर प्यूरीफायर का सालाना एएमसी चाहिए","category":"ro_service","lang":"hi"}

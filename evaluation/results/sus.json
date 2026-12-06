@@ -1,0 +1,39 @@
+{
+  "script": "evaluation/sus/calculate.js",
+  "ranAt": "2026-12-06T15:41:56.118Z",
+  "inputFile": "evaluation/sus/responses.template.json",
+  "status": "awaiting_human_participants",
+  "overall": {
+    "participants": 0,
+    "meanSus": null,
+    "sdSus": null,
+    "medianSus": null,
+    "minSus": null,
+    "maxSus": null,
+    "adjective": null,
+    "taskCompletionRatePct": null
+  },
+  "byGroup": {
+    "customer": {
+      "participants": 0,
+      "meanSus": null,
+      "sdSus": null,
+      "medianSus": null,
+      "minSus": null,
+      "maxSus": null,
+      "adjective": null,
+      "taskCompletionRatePct": null
+    },
+    "provider": {
+      "participants": 0,
+      "meanSus": null,
+      "sdSus": null,
+      "medianSus": null,
+      "minSus": null,
+      "maxSus": null,
+      "adjective": null,
+      "taskCompletionRatePct": null
+    }
+  },
+  "participants": []
+}

@@ -1,0 +1,1192 @@
+{
+  "script": "evaluation/classifier/evaluate.js",
+  "ranAt": "2026-12-06T15:41:46.009Z",
+  "node": "v22.16.0",
+  "dataset": {
+    "file": "evaluation/classifier/data/starter.developer.jsonl",
+    "developerWritten": true,
+    "warning": "Developer-written starter data (R8.1). Numbers reflect a smoke test on synthetic prompts, not real customer descriptions.",
+    "totalRows": 480,
+    "split": {
+      "seed": 20261206,
+      "train": 360,
+      "validation": 60,
+      "test": 60
+    },
+    "testCounts": {
+      "ac_repair": {
+        "en": 2,
+        "hi": 2,
+        "hinglish": 2
+      },
+      "appliance_repair": {
+        "en": 2,
+        "hi": 2,
+        "hinglish": 2
+      },
+      "carpenter": {
+        "en": 2,
+        "hi": 2,
+        "hinglish": 2
+      },
+      "electrician": {
+        "en": 2,
+        "hi": 2,
+        "hinglish": 2
+      },
+      "home_cleaning": {
+        "en": 2,
+        "hi": 2,
+        "hinglish": 2
+      },
+      "painter": {
+        "en": 2,
+        "hi": 2,
+        "hinglish": 2
+      },
+      "pest_control": {
+        "en": 2,
+        "hi": 2,
+        "hinglish": 2
+      },
+      "plumber": {
+        "en": 2,
+        "hi": 2,
+        "hinglish": 2
+      },
+      "ro_service": {
+        "en": 2,
+        "hi": 2,
+        "hinglish": 2
+      },
+      "salon_at_home": {
+        "en": 2,
+        "hi": 2,
+        "hinglish": 2
+      }
+    }
+  },
+  "shippedModel": {
+    "file": "server/src/modules/classifier/model/m2.json",
+    "trainedAt": "2026-12-06T13:42:57.630Z",
+    "dataMeta": {
+      "file": "evaluation/classifier/data/starter.developer.jsonl",
+      "developerWritten": true,
+      "splitSeed": 20261206,
+      "rowsUsed": 420,
+      "testRowsHeldOut": 60
+    },
+    "leakFreeTestCheck": true
+  },
+  "methods": {
+    "M1": {
+      "method": "M1 Keyword baseline",
+      "overall": {
+        "n": 60,
+        "correct": 48,
+        "accuracy": 0.8,
+        "macroF1": 0.8202131202131202,
+        "perClass": {
+          "electrician": {
+            "tp": 6,
+            "fp": 2,
+            "fn": 0,
+            "support": 6,
+            "precision": 0.75,
+            "recall": 1,
+            "f1": 0.8571428571428571
+          },
+          "plumber": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 1,
+            "support": 6,
+            "precision": 0.8333333333333334,
+            "recall": 0.8333333333333334,
+            "f1": 0.8333333333333334
+          },
+          "carpenter": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 1,
+            "support": 6,
+            "precision": 0.8333333333333334,
+            "recall": 0.8333333333333334,
+            "f1": 0.8333333333333334
+          },
+          "ac_repair": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 1,
+            "support": 6,
+            "precision": 0.8333333333333334,
+            "recall": 0.8333333333333334,
+            "f1": 0.8333333333333334
+          },
+          "appliance_repair": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 3,
+            "support": 6,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "painter": {
+            "tp": 5,
+            "fp": 2,
+            "fn": 1,
+            "support": 6,
+            "precision": 0.7142857142857143,
+            "recall": 0.8333333333333334,
+            "f1": 0.7692307692307692
+          },
+          "home_cleaning": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "support": 6,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "pest_control": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 1,
+            "support": 6,
+            "precision": 1,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091
+          },
+          "salon_at_home": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 4,
+            "support": 6,
+            "precision": 1,
+            "recall": 0.3333333333333333,
+            "f1": 0.5
+          },
+          "ro_service": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 0,
+            "support": 6,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          }
+        }
+      },
+      "byLanguage": {
+        "en": {
+          "n": 20,
+          "correct": 13,
+          "accuracy": 0.65,
+          "macroF1": 0.6133333333333334,
+          "perClass": {
+            "electrician": {
+              "tp": 2,
+              "fp": 2,
+              "fn": 0,
+              "support": 2,
+              "precision": 0.5,
+              "recall": 1,
+              "f1": 0.6666666666666666
+            },
+            "plumber": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "carpenter": {
+              "tp": 1,
+              "fp": 1,
+              "fn": 1,
+              "support": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5
+            },
+            "ac_repair": {
+              "tp": 1,
+              "fp": 1,
+              "fn": 1,
+              "support": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5
+            },
+            "appliance_repair": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "support": 2,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "painter": {
+              "tp": 2,
+              "fp": 1,
+              "fn": 0,
+              "support": 2,
+              "precision": 0.6666666666666666,
+              "recall": 1,
+              "f1": 0.8
+            },
+            "home_cleaning": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "pest_control": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "support": 2,
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            },
+            "salon_at_home": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "support": 2,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "ro_service": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            }
+          }
+        },
+        "hi": {
+          "n": 20,
+          "correct": 17,
+          "accuracy": 0.85,
+          "macroF1": 0.8833333333333332,
+          "perClass": {
+            "electrician": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "plumber": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "support": 2,
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            },
+            "carpenter": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "ac_repair": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "appliance_repair": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "painter": {
+              "tp": 1,
+              "fp": 1,
+              "fn": 1,
+              "support": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5
+            },
+            "home_cleaning": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "pest_control": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "salon_at_home": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "support": 2,
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            },
+            "ro_service": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            }
+          }
+        },
+        "hinglish": {
+          "n": 20,
+          "correct": 18,
+          "accuracy": 0.9,
+          "macroF1": 0.9133333333333333,
+          "perClass": {
+            "electrician": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "plumber": {
+              "tp": 2,
+              "fp": 1,
+              "fn": 0,
+              "support": 2,
+              "precision": 0.6666666666666666,
+              "recall": 1,
+              "f1": 0.8
+            },
+            "carpenter": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "ac_repair": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "appliance_repair": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "support": 2,
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            },
+            "painter": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "home_cleaning": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "pest_control": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "salon_at_home": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "support": 2,
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            },
+            "ro_service": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            }
+          }
+        }
+      },
+      "threshold": 0.6,
+      "aboveThresholdCount": 46,
+      "belowThresholdCount": 14,
+      "aboveThresholdAccuracy": 0.9565217391304348,
+      "top3Correct": 56,
+      "top3Accuracy": 0.9333333333333333,
+      "timingMs": {
+        "count": 60,
+        "minMs": 0.03,
+        "meanMs": 0.14,
+        "p50Ms": 0.1,
+        "p95Ms": 0.24,
+        "p99Ms": 1.1,
+        "maxMs": 1.1
+      },
+      "misclassified": [
+        {
+          "text": "air conditioner smells musty when switched on",
+          "lang": "en",
+          "gold": "ac_repair",
+          "predicted": "electrician",
+          "confidence": 1,
+          "top3": [
+            "electrician",
+            "plumber",
+            "carpenter"
+          ]
+        },
+        {
+          "text": "fridge not cooling, freezer is fine",
+          "lang": "en",
+          "gold": "appliance_repair",
+          "predicted": "ac_repair",
+          "confidence": 0.5,
+          "top3": [
+            "ac_repair",
+            "appliance_repair",
+            "electrician"
+          ]
+        },
+        {
+          "text": "refrigerator light is on but nothing inside is cold",
+          "lang": "en",
+          "gold": "appliance_repair",
+          "predicted": "electrician",
+          "confidence": 0.5,
+          "top3": [
+            "electrician",
+            "appliance_repair",
+            "plumber"
+          ]
+        },
+        {
+          "text": "fridge me barf bahut jam rahi hai",
+          "lang": "hinglish",
+          "gold": "appliance_repair",
+          "predicted": "plumber",
+          "confidence": 0.5,
+          "top3": [
+            "plumber",
+            "appliance_repair",
+            "electrician"
+          ]
+        },
+        {
+          "text": "fix curtain rods on two windows",
+          "lang": "en",
+          "gold": "carpenter",
+          "predicted": null,
+          "confidence": 0,
+          "top3": [
+            "electrician",
+            "plumber",
+            "carpenter"
+          ]
+        },
+        {
+          "text": "दीवार पर सफेद नमक जैसे धब्बे आ रहे हैं",
+          "lang": "hi",
+          "gold": "painter",
+          "predicted": null,
+          "confidence": 0,
+          "top3": [
+            "electrician",
+            "plumber",
+            "carpenter"
+          ]
+        },
+        {
+          "text": "termites eating the wooden door frame",
+          "lang": "en",
+          "gold": "pest_control",
+          "predicted": "carpenter",
+          "confidence": 0.6,
+          "top3": [
+            "carpenter",
+            "pest_control",
+            "electrician"
+          ]
+        },
+        {
+          "text": "बाथरूम की दीवार से पानी रिस रहा है",
+          "lang": "hi",
+          "gold": "plumber",
+          "predicted": null,
+          "confidence": 0,
+          "top3": [
+            "electrician",
+            "plumber",
+            "carpenter"
+          ]
+        },
+        {
+          "text": "de-tan pack and bleach at home",
+          "lang": "en",
+          "gold": "salon_at_home",
+          "predicted": null,
+          "confidence": 0,
+          "top3": [
+            "electrician",
+            "plumber",
+            "carpenter"
+          ]
+        },
+        {
+          "text": "hair colour for my mother at home",
+          "lang": "en",
+          "gold": "salon_at_home",
+          "predicted": "painter",
+          "confidence": 0.5,
+          "top3": [
+            "painter",
+            "salon_at_home",
+            "electrician"
+          ]
+        },
+        {
+          "text": "माँ के बालों में रंग करवाना है",
+          "lang": "hi",
+          "gold": "salon_at_home",
+          "predicted": "painter",
+          "confidence": 0.5,
+          "top3": [
+            "painter",
+            "salon_at_home",
+            "electrician"
+          ]
+        },
+        {
+          "text": "dadhi trim aur shave ghar pe karwani hai",
+          "lang": "hinglish",
+          "gold": "salon_at_home",
+          "predicted": null,
+          "confidence": 0,
+          "top3": [
+            "electrician",
+            "plumber",
+            "carpenter"
+          ]
+        }
+      ]
+    },
+    "M2": {
+      "method": "M2 TF-IDF + LR",
+      "overall": {
+        "n": 60,
+        "correct": 49,
+        "accuracy": 0.8166666666666667,
+        "macroF1": 0.8139310689310688,
+        "perClass": {
+          "electrician": {
+            "tp": 6,
+            "fp": 4,
+            "fn": 0,
+            "support": 6,
+            "precision": 0.6,
+            "recall": 1,
+            "f1": 0.7499999999999999
+          },
+          "plumber": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 1,
+            "support": 6,
+            "precision": 1,
+            "recall": 0.8333333333333334,
+            "f1": 0.9090909090909091
+          },
+          "carpenter": {
+            "tp": 3,
+            "fp": 1,
+            "fn": 3,
+            "support": 6,
+            "precision": 0.75,
+            "recall": 0.5,
+            "f1": 0.6
+          },
+          "ac_repair": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 2,
+            "support": 6,
+            "precision": 1,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          },
+          "appliance_repair": {
+            "tp": 6,
+            "fp": 2,
+            "fn": 0,
+            "support": 6,
+            "precision": 0.75,
+            "recall": 1,
+            "f1": 0.8571428571428571
+          },
+          "painter": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 1,
+            "support": 6,
+            "precision": 0.8333333333333334,
+            "recall": 0.8333333333333334,
+            "f1": 0.8333333333333334
+          },
+          "home_cleaning": {
+            "tp": 6,
+            "fp": 1,
+            "fn": 0,
+            "support": 6,
+            "precision": 0.8571428571428571,
+            "recall": 1,
+            "f1": 0.923076923076923
+          },
+          "pest_control": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 1,
+            "support": 6,
+            "precision": 0.8333333333333334,
+            "recall": 0.8333333333333334,
+            "f1": 0.8333333333333334
+          },
+          "salon_at_home": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 1,
+            "support": 6,
+            "precision": 0.8333333333333334,
+            "recall": 0.8333333333333334,
+            "f1": 0.8333333333333334
+          },
+          "ro_service": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 2,
+            "support": 6,
+            "precision": 1,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          }
+        }
+      },
+      "byLanguage": {
+        "en": {
+          "n": 20,
+          "correct": 15,
+          "accuracy": 0.75,
+          "macroF1": 0.7066666666666667,
+          "perClass": {
+            "electrician": {
+              "tp": 2,
+              "fp": 2,
+              "fn": 0,
+              "support": 2,
+              "precision": 0.5,
+              "recall": 1,
+              "f1": 0.6666666666666666
+            },
+            "plumber": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "support": 2,
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            },
+            "carpenter": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "support": 2,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            },
+            "ac_repair": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "support": 2,
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            },
+            "appliance_repair": {
+              "tp": 2,
+              "fp": 1,
+              "fn": 0,
+              "support": 2,
+              "precision": 0.6666666666666666,
+              "recall": 1,
+              "f1": 0.8
+            },
+            "painter": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "home_cleaning": {
+              "tp": 2,
+              "fp": 1,
+              "fn": 0,
+              "support": 2,
+              "precision": 0.6666666666666666,
+              "recall": 1,
+              "f1": 0.8
+            },
+            "pest_control": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "support": 2,
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            },
+            "salon_at_home": {
+              "tp": 2,
+              "fp": 1,
+              "fn": 0,
+              "support": 2,
+              "precision": 0.6666666666666666,
+              "recall": 1,
+              "f1": 0.8
+            },
+            "ro_service": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            }
+          }
+        },
+        "hi": {
+          "n": 20,
+          "correct": 17,
+          "accuracy": 0.85,
+          "macroF1": 0.8433333333333334,
+          "perClass": {
+            "electrician": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "plumber": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "carpenter": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "support": 2,
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            },
+            "ac_repair": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "appliance_repair": {
+              "tp": 2,
+              "fp": 1,
+              "fn": 0,
+              "support": 2,
+              "precision": 0.6666666666666666,
+              "recall": 1,
+              "f1": 0.8
+            },
+            "painter": {
+              "tp": 1,
+              "fp": 1,
+              "fn": 1,
+              "support": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5
+            },
+            "home_cleaning": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "pest_control": {
+              "tp": 2,
+              "fp": 1,
+              "fn": 0,
+              "support": 2,
+              "precision": 0.6666666666666666,
+              "recall": 1,
+              "f1": 0.8
+            },
+            "salon_at_home": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "support": 2,
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            },
+            "ro_service": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            }
+          }
+        },
+        "hinglish": {
+          "n": 20,
+          "correct": 17,
+          "accuracy": 0.85,
+          "macroF1": 0.8133333333333332,
+          "perClass": {
+            "electrician": {
+              "tp": 2,
+              "fp": 2,
+              "fn": 0,
+              "support": 2,
+              "precision": 0.5,
+              "recall": 1,
+              "f1": 0.6666666666666666
+            },
+            "plumber": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "carpenter": {
+              "tp": 2,
+              "fp": 1,
+              "fn": 0,
+              "support": 2,
+              "precision": 0.6666666666666666,
+              "recall": 1,
+              "f1": 0.8
+            },
+            "ac_repair": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1,
+              "support": 2,
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6666666666666666
+            },
+            "appliance_repair": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "painter": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "home_cleaning": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "pest_control": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "salon_at_home": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            "ro_service": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "support": 2,
+              "precision": 0,
+              "recall": 0,
+              "f1": 0
+            }
+          }
+        }
+      },
+      "threshold": 0.6,
+      "aboveThresholdCount": 29,
+      "belowThresholdCount": 31,
+      "aboveThresholdAccuracy": 0.9655172413793104,
+      "top3Correct": 57,
+      "top3Accuracy": 0.95,
+      "timingMs": {
+        "count": 60,
+        "minMs": 0.06,
+        "meanMs": 0.23,
+        "p50Ms": 0.13,
+        "p95Ms": 0.39,
+        "p99Ms": 3.97,
+        "maxMs": 3.97
+      },
+      "misclassified": [
+        {
+          "text": "air conditioner smells musty when switched on",
+          "lang": "en",
+          "gold": "ac_repair",
+          "predicted": "electrician",
+          "confidence": 0.46,
+          "top3": [
+            "electrician",
+            "ac_repair",
+            "salon_at_home"
+          ]
+        },
+        {
+          "text": "AC chalate hi seelan jaisi smell aati hai",
+          "lang": "hinglish",
+          "gold": "ac_repair",
+          "predicted": "electrician",
+          "confidence": 0.384,
+          "top3": [
+            "electrician",
+            "ac_repair",
+            "painter"
+          ]
+        },
+        {
+          "text": "dining chair is wobbly, joint has come apart",
+          "lang": "en",
+          "gold": "carpenter",
+          "predicted": "salon_at_home",
+          "confidence": 0.209,
+          "top3": [
+            "salon_at_home",
+            "carpenter",
+            "plumber"
+          ]
+        },
+        {
+          "text": "fix curtain rods on two windows",
+          "lang": "en",
+          "gold": "carpenter",
+          "predicted": "home_cleaning",
+          "confidence": 0.174,
+          "top3": [
+            "home_cleaning",
+            "carpenter",
+            "ac_repair"
+          ]
+        },
+        {
+          "text": "दराज़ अटक गई है, खुलती नहीं",
+          "lang": "hi",
+          "gold": "carpenter",
+          "predicted": "appliance_repair",
+          "confidence": 0.335,
+          "top3": [
+            "appliance_repair",
+            "carpenter",
+            "electrician"
+          ]
+        },
+        {
+          "text": "दीवार पर सफेद नमक जैसे धब्बे आ रहे हैं",
+          "lang": "hi",
+          "gold": "painter",
+          "predicted": "pest_control",
+          "confidence": 0.49,
+          "top3": [
+            "pest_control",
+            "painter",
+            "salon_at_home"
+          ]
+        },
+        {
+          "text": "lizards and spiders in every room",
+          "lang": "en",
+          "gold": "pest_control",
+          "predicted": "electrician",
+          "confidence": 0.169,
+          "top3": [
+            "electrician",
+            "pest_control",
+            "carpenter"
+          ]
+        },
+        {
+          "text": "need new pipes and a connection for the bathroom geyser line",
+          "lang": "en",
+          "gold": "plumber",
+          "predicted": "appliance_repair",
+          "confidence": 0.314,
+          "top3": [
+            "appliance_repair",
+            "plumber",
+            "home_cleaning"
+          ]
+        },
+        {
+          "text": "RO naye ghar me shift karke lagwana hai",
+          "lang": "hinglish",
+          "gold": "ro_service",
+          "predicted": "electrician",
+          "confidence": 0.182,
+          "top3": [
+            "electrician",
+            "salon_at_home",
+            "pest_control"
+          ]
+        },
+        {
+          "text": "naya RO lagwana hai kitchen me",
+          "lang": "hinglish",
+          "gold": "ro_service",
+          "predicted": "carpenter",
+          "confidence": 0.296,
+          "top3": [
+            "carpenter",
+            "electrician",
+            "plumber"
+          ]
+        },
+        {
+          "text": "माँ के बालों में रंग करवाना है",
+          "lang": "hi",
+          "gold": "salon_at_home",
+          "predicted": "painter",
+          "confidence": 0.696,
+          "top3": [
+            "painter",
+            "pest_control",
+            "home_cleaning"
+          ]
+        }
+      ]
+    },
+    "M3": {
+      "method": "M3 Zero-shot LLM",
+      "status": "off",
+      "note": "CLASSIFIER_LLM=off by default (owner chose built-in classification only on 2026-12-06; R1.5, R8.1). Not executed."
+    }
+  }
+}

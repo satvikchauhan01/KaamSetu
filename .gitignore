@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# secrets (R6.3): only .env.example and .env.test are shared
+.env
+.env.local
+.env.*.local
+
+# local data
+.mongo-data/
+server/uploads/
+server/uploads-test/
+
+# build output
+dist/
+coverage/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Word lock files
+~$*.docx
+.claude

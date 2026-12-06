@@ -1,0 +1,1977 @@
+{
+  "script": "evaluation/concurrency.js",
+  "ranAt": "2026-12-06T15:41:58.658Z",
+  "environment": {
+    "platform": "Windows_NT 10.0.26300 (x64)",
+    "cpu": "AMD Ryzen 7 5800HS with Radeon Graphics        ",
+    "cpuCores": 16,
+    "memoryGb": 15.4,
+    "node": "v22.16.0",
+    "dbSource": "docker-27018",
+    "mongoVersion": "8.3.17"
+  },
+  "config": {
+    "trials": 50,
+    "requestsPerTrial": 100
+  },
+  "summary": [
+    {
+      "mode": "naive_check_then_insert",
+      "label": "Naive check-then-insert",
+      "trials": 50,
+      "requestsPerTrial": 100,
+      "avgSuccessfulBookingsPerTrial": 94.26,
+      "minSuccessfulBookingsPerTrial": 52,
+      "maxSuccessfulBookingsPerTrial": 100,
+      "trialsWithDoubleBooking": 50,
+      "doubleBookingRatePct": 100,
+      "allSlotLockInvariantsHeld": null
+    },
+    {
+      "mode": "kaamsetu_same_unit",
+      "label": "KaamSetu slot locks (same unit)",
+      "trials": 50,
+      "requestsPerTrial": 100,
+      "avgSuccessfulBookingsPerTrial": 1,
+      "minSuccessfulBookingsPerTrial": 1,
+      "maxSuccessfulBookingsPerTrial": 1,
+      "trialsWithDoubleBooking": 0,
+      "doubleBookingRatePct": 0,
+      "allSlotLockInvariantsHeld": true
+    },
+    {
+      "mode": "kaamsetu_overlapping_lengths",
+      "label": "KaamSetu slot locks (overlapping lengths)",
+      "trials": 50,
+      "requestsPerTrial": 100,
+      "avgSuccessfulBookingsPerTrial": 1,
+      "minSuccessfulBookingsPerTrial": 1,
+      "maxSuccessfulBookingsPerTrial": 1,
+      "trialsWithDoubleBooking": 0,
+      "doubleBookingRatePct": 0,
+      "allSlotLockInvariantsHeld": true
+    }
+  ],
+  "modes": [
+    {
+      "mode": "naive_check_then_insert",
+      "label": "Naive check-then-insert",
+      "trials": 50,
+      "requestsPerTrial": 100,
+      "avgSuccessfulBookingsPerTrial": 94.26,
+      "minSuccessfulBookingsPerTrial": 52,
+      "maxSuccessfulBookingsPerTrial": 100,
+      "trialsWithDoubleBooking": 50,
+      "doubleBookingRatePct": 100,
+      "allSlotLockInvariantsHeld": null,
+      "trialDetails": [
+        {
+          "trial": 1,
+          "http201": 57,
+          "http409": 43,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 43
+          },
+          "dbBookings": 57,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 2,
+          "http201": 68,
+          "http409": 32,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 32
+          },
+          "dbBookings": 68,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 3,
+          "http201": 92,
+          "http409": 8,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 8
+          },
+          "dbBookings": 92,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 4,
+          "http201": 56,
+          "http409": 44,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 44
+          },
+          "dbBookings": 56,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 5,
+          "http201": 64,
+          "http409": 36,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 36
+          },
+          "dbBookings": 64,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 6,
+          "http201": 52,
+          "http409": 48,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 48
+          },
+          "dbBookings": 52,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 7,
+          "http201": 61,
+          "http409": 39,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 39
+          },
+          "dbBookings": 61,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 8,
+          "http201": 93,
+          "http409": 7,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 7
+          },
+          "dbBookings": 93,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 9,
+          "http201": 77,
+          "http409": 23,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 23
+          },
+          "dbBookings": 77,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 10,
+          "http201": 99,
+          "http409": 1,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 1
+          },
+          "dbBookings": 99,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 11,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 12,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 13,
+          "http201": 99,
+          "http409": 1,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 1
+          },
+          "dbBookings": 99,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 14,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 15,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 16,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 17,
+          "http201": 99,
+          "http409": 1,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 1
+          },
+          "dbBookings": 99,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 18,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 19,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 20,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 21,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 22,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 23,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 24,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 25,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 26,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 27,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 28,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 29,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 30,
+          "http201": 97,
+          "http409": 3,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 3
+          },
+          "dbBookings": 97,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 31,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 32,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 33,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 34,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 35,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 36,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 37,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 38,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 39,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 40,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 41,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 42,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 43,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 44,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 45,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 46,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 47,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 48,
+          "http201": 99,
+          "http409": 1,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 1
+          },
+          "dbBookings": 99,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 49,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        },
+        {
+          "trial": 50,
+          "http201": 100,
+          "http409": 0,
+          "otherStatuses": {},
+          "errorCodes": {},
+          "dbBookings": 100,
+          "dbLocks": 0,
+          "doubleBooked": true,
+          "invariantOk": null
+        }
+      ]
+    },
+    {
+      "mode": "kaamsetu_same_unit",
+      "label": "KaamSetu slot locks (same unit)",
+      "trials": 50,
+      "requestsPerTrial": 100,
+      "avgSuccessfulBookingsPerTrial": 1,
+      "minSuccessfulBookingsPerTrial": 1,
+      "maxSuccessfulBookingsPerTrial": 1,
+      "trialsWithDoubleBooking": 0,
+      "doubleBookingRatePct": 0,
+      "allSlotLockInvariantsHeld": true,
+      "trialDetails": [
+        {
+          "trial": 1,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 2,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 3,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 4,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 5,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 6,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 7,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 8,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 9,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 10,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 11,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 12,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 13,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 14,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 15,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 16,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 17,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 18,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 19,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 20,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 21,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 22,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 23,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 24,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 25,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 26,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 27,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 28,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 29,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 30,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 31,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 32,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 33,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 34,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 35,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 36,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 37,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 38,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 39,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 40,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 41,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 42,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 43,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 44,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 45,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 46,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 47,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 48,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 49,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 50,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        }
+      ]
+    },
+    {
+      "mode": "kaamsetu_overlapping_lengths",
+      "label": "KaamSetu slot locks (overlapping lengths)",
+      "trials": 50,
+      "requestsPerTrial": 100,
+      "avgSuccessfulBookingsPerTrial": 1,
+      "minSuccessfulBookingsPerTrial": 1,
+      "maxSuccessfulBookingsPerTrial": 1,
+      "trialsWithDoubleBooking": 0,
+      "doubleBookingRatePct": 0,
+      "allSlotLockInvariantsHeld": true,
+      "trialDetails": [
+        {
+          "trial": 1,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 2,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 3,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 4,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 5,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 6,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 7,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 8,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 9,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 10,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 11,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 12,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 13,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 14,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 15,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 16,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 17,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 18,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 19,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 20,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 21,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 22,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 23,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 24,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 25,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 26,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 27,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 28,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 29,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 30,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 31,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 2,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 32,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 33,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 34,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 35,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 36,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 37,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 38,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 39,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 40,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 41,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 42,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 43,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 44,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 45,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 46,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 47,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 48,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 49,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        },
+        {
+          "trial": 50,
+          "http201": 1,
+          "http409": 99,
+          "otherStatuses": {},
+          "errorCodes": {
+            "SLOT_TAKEN": 99
+          },
+          "dbBookings": 1,
+          "dbLocks": 3,
+          "doubleBooked": false,
+          "invariantOk": true
+        }
+      ]
+    }
+  ]
+}

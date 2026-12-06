@@ -1,0 +1,224 @@
+{
+  "script": "evaluation/ranking/ndcg.js",
+  "ranAt": "2026-12-06T15:41:51.468Z",
+  "inputFile": "evaluation/ranking/study-scenarios.json",
+  "status": "awaiting_human_judgments",
+  "k": 5,
+  "totalScenarios": 5,
+  "scoredScenarios": 0,
+  "totalJudgments": 0,
+  "tableX": {
+    "nearest": {
+      "normal": null,
+      "urgent": null,
+      "overall": null
+    },
+    "highest_rating": {
+      "normal": null,
+      "urgent": null,
+      "overall": null
+    },
+    "kaamsetu_normal": {
+      "normal": null,
+      "urgent": null,
+      "overall": null
+    },
+    "kaamsetu_urgent": {
+      "normal": null,
+      "urgent": null,
+      "overall": null
+    }
+  },
+  "scenarios": [
+    {
+      "id": "normal-painter",
+      "title": "Planned interior wall painting quote (Kothrud)",
+      "urgent": false,
+      "candidateCount": 5,
+      "judgmentCount": 0,
+      "rankingsTop5": {
+        "nearest": [
+          "prov_21",
+          "prov_39",
+          "prov_37",
+          "prov_9",
+          "prov_38"
+        ],
+        "highest_rating": [
+          "prov_21",
+          "prov_39",
+          "prov_37",
+          "prov_9",
+          "prov_38"
+        ],
+        "kaamsetu_normal": [
+          "prov_21",
+          "prov_37",
+          "prov_9",
+          "prov_39",
+          "prov_38"
+        ],
+        "kaamsetu_urgent": [
+          "prov_21",
+          "prov_37",
+          "prov_9",
+          "prov_39",
+          "prov_38"
+        ]
+      },
+      "ndcgAtK": null
+    },
+    {
+      "id": "normal-carpenter",
+      "title": "Door lock fitting & cabinet repair this week (Aundh)",
+      "urgent": false,
+      "candidateCount": 5,
+      "judgmentCount": 0,
+      "rankingsTop5": {
+        "nearest": [
+          "prov_5",
+          "prov_21",
+          "prov_23",
+          "prov_24",
+          "prov_22"
+        ],
+        "highest_rating": [
+          "prov_5",
+          "prov_21",
+          "prov_23",
+          "prov_24",
+          "prov_22"
+        ],
+        "kaamsetu_normal": [
+          "prov_5",
+          "prov_23",
+          "prov_21",
+          "prov_22",
+          "prov_24"
+        ],
+        "kaamsetu_urgent": [
+          "prov_5",
+          "prov_21",
+          "prov_23",
+          "prov_24",
+          "prov_22"
+        ]
+      },
+      "ndcgAtK": null
+    },
+    {
+      "id": "normal-cleaning",
+      "title": "Weekend kitchen deep cleaning (Koregaon Park)",
+      "urgent": false,
+      "candidateCount": 5,
+      "judgmentCount": 0,
+      "rankingsTop5": {
+        "nearest": [
+          "prov_33",
+          "prov_8",
+          "prov_36",
+          "prov_35",
+          "prov_34"
+        ],
+        "highest_rating": [
+          "prov_33",
+          "prov_8",
+          "prov_36",
+          "prov_35",
+          "prov_34"
+        ],
+        "kaamsetu_normal": [
+          "prov_33",
+          "prov_8",
+          "prov_35",
+          "prov_34",
+          "prov_36"
+        ],
+        "kaamsetu_urgent": [
+          "prov_33",
+          "prov_8",
+          "prov_35",
+          "prov_36",
+          "prov_34"
+        ]
+      },
+      "ndcgAtK": null
+    },
+    {
+      "id": "urgent-electrician",
+      "title": "Urgent main-switch tripping right now (Shivajinagar)",
+      "urgent": true,
+      "candidateCount": 7,
+      "judgmentCount": 0,
+      "rankingsTop5": {
+        "nearest": [
+          "prov_1",
+          "prov_15",
+          "prov_0",
+          "prov_12",
+          "prov_13"
+        ],
+        "highest_rating": [
+          "prov_1",
+          "prov_15",
+          "prov_0",
+          "prov_12",
+          "prov_13"
+        ],
+        "kaamsetu_normal": [
+          "prov_1",
+          "prov_15",
+          "prov_0",
+          "prov_13",
+          "prov_2"
+        ],
+        "kaamsetu_urgent": [
+          "prov_1",
+          "prov_0",
+          "prov_15",
+          "prov_12",
+          "prov_2"
+        ]
+      },
+      "ndcgAtK": null
+    },
+    {
+      "id": "urgent-plumber",
+      "title": "Urgent pipe leakage in bathroom (Baner)",
+      "urgent": true,
+      "candidateCount": 6,
+      "judgmentCount": 0,
+      "rankingsTop5": {
+        "nearest": [
+          "prov_18",
+          "prov_3",
+          "prov_4",
+          "prov_17",
+          "prov_16"
+        ],
+        "highest_rating": [
+          "prov_18",
+          "prov_3",
+          "prov_4",
+          "prov_17",
+          "prov_16"
+        ],
+        "kaamsetu_normal": [
+          "prov_3",
+          "prov_18",
+          "prov_19",
+          "prov_17",
+          "prov_16"
+        ],
+        "kaamsetu_urgent": [
+          "prov_18",
+          "prov_3",
+          "prov_17",
+          "prov_16",
+          "prov_19"
+        ]
+      },
+      "ndcgAtK": null
+    }
+  ]
+}

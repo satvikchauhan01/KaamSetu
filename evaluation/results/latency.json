@@ -1,0 +1,105 @@
+{
+  "script": "evaluation/latency.js",
+  "ranAt": "2026-12-06T15:44:54.944Z",
+  "note": "Plain Node HTTP benchmark instead of k6 (ROADMAP Phase 10, PAPER_SYNC row 2); RATE_LIMIT_ENABLED=false; M3 classifier off.",
+  "environment": {
+    "platform": "Windows_NT 10.0.26300 (x64)",
+    "cpu": "AMD Ryzen 7 5800HS with Radeon Graphics        ",
+    "cpuCores": 16,
+    "memoryGb": 15.4,
+    "node": "v22.16.0",
+    "dbSource": "docker-27018",
+    "mongoVersion": "8.3.17",
+    "seededVerifiedProviders": 47
+  },
+  "config": {
+    "concurrency": 50,
+    "requestsPerEndpoint": 200
+  },
+  "endpoints": [
+    {
+      "name": "Search and rank providers",
+      "method": "GET",
+      "endpoint": "/api/v1/providers/search",
+      "concurrency": 50,
+      "requests": 200,
+      "wallTimeMs": 2072,
+      "rps": 96.51,
+      "errorCount": 0,
+      "errorRatePct": 0,
+      "statusCounts": {
+        "200": 200
+      },
+      "count": 200,
+      "minMs": 180,
+      "meanMs": 501.22,
+      "p50Ms": 429.16,
+      "p95Ms": 809.62,
+      "p99Ms": 895.03,
+      "maxMs": 961.53
+    },
+    {
+      "name": "Create booking",
+      "method": "POST",
+      "endpoint": "/api/v1/bookings",
+      "concurrency": 50,
+      "requests": 200,
+      "wallTimeMs": 5782,
+      "rps": 34.59,
+      "errorCount": 0,
+      "errorRatePct": 0,
+      "statusCounts": {
+        "201": 200
+      },
+      "count": 200,
+      "minMs": 437.38,
+      "meanMs": 1304.21,
+      "p50Ms": 1166.43,
+      "p95Ms": 2643.42,
+      "p99Ms": 3659.49,
+      "maxMs": 4256
+    },
+    {
+      "name": "Update booking status (accept)",
+      "method": "POST",
+      "endpoint": "/api/v1/bookings/:id/accept",
+      "concurrency": 50,
+      "requests": 200,
+      "wallTimeMs": 5332,
+      "rps": 37.51,
+      "errorCount": 0,
+      "errorRatePct": 0,
+      "statusCounts": {
+        "200": 200
+      },
+      "count": 200,
+      "minMs": 268.39,
+      "meanMs": 1209.19,
+      "p50Ms": 1068.68,
+      "p95Ms": 2682.11,
+      "p99Ms": 4003.79,
+      "maxMs": 4513.94
+    },
+    {
+      "name": "Classify problem text",
+      "method": "POST",
+      "endpoint": "/api/v1/classify",
+      "concurrency": 50,
+      "requests": 200,
+      "wallTimeMs": 705,
+      "rps": 283.64,
+      "errorCount": 0,
+      "errorRatePct": 0,
+      "statusCounts": {
+        "200": 200
+      },
+      "count": 200,
+      "minMs": 135.67,
+      "meanMs": 172.68,
+      "p50Ms": 162.08,
+      "p95Ms": 228.05,
+      "p99Ms": 229.12,
+      "maxMs": 230.01
+    }
+  ]
+}

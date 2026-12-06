@@ -1,0 +1,14 @@
+{
+  "script": "evaluation/sus/calculate.js",
+  "mode": "self-test",
+  "ranAt": "2026-12-06T15:41:54.014Z",
+  "note": "Deterministic mathematical unit verification only (NOT human usability study data, R8.1).",
+  "assertions": {
+    "maxScoreCheck": 100,
+    "minScoreCheck": 0,
+    "neutralScoreCheck": 50,
+    "fixtureMeanSus": 87.5,
+    "fixtureAdjective": "Best Imaginable"
+  },
+  "passed": true
+}

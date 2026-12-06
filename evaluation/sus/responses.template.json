@@ -1,0 +1,12 @@
+{
+  "study": "KaamSetu SUS Usability Study (Paper Section VIII-E)",
+  "note": "Empty participant template. Add real participant entries using questionnaire.md or questionnaire.html, then score with node evaluation/sus/calculate.js.",
+  "schema": {
+    "participantId": "string, e.g. C01",
+    "group": "customer | provider",
+    "language": "en | hi",
+    "tasksCompleted": "[boolean, boolean, boolean]",
+    "answers": "[1..5 x 10 integers for SUS Q1..Q10]"
+  },
+  "participants": []
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="KaamSetu: book electricians, plumbers, cleaners and other trusted workers near you, by the slot." />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="KaamSetu" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>KaamSetu · Trusted help at home</title>
+    <!--
+      Applies the saved theme before the first paint, so a dark-mode user never sees a white
+      flash. Kept tiny and inline on purpose; the React ThemeProvider takes over after load.
+      If this page is ever served with a Content-Security-Policy, allow this script by hash.
+    -->
+    <script>
+      (function () {
+        try {
+          var p = localStorage.getItem('ks_theme');
+          var dark = p === 'dark' || (p !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          var root = document.documentElement;
+          root.classList.toggle('dark', dark);
+          root.style.colorScheme = dark ? 'dark' : 'light';
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', dark ? '#0b0a14' : '#ffffff');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>KaamSetu needs JavaScript to run. Please enable it in your browser settings.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

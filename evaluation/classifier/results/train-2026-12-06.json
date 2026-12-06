@@ -1,0 +1,835 @@
+{
+  "script": "evaluation/classifier/train.js",
+  "ranAt": "2026-12-06T13:42:57.630Z",
+  "node": "v22.16.0",
+  "dataset": {
+    "file": "evaluation/classifier/data/starter.developer.jsonl",
+    "rows": 480,
+    "counts": {
+      "electrician": {
+        "en": 16,
+        "hinglish": 16,
+        "hi": 16
+      },
+      "plumber": {
+        "en": 16,
+        "hinglish": 16,
+        "hi": 16
+      },
+      "carpenter": {
+        "en": 16,
+        "hinglish": 16,
+        "hi": 16
+      },
+      "ac_repair": {
+        "en": 16,
+        "hinglish": 16,
+        "hi": 16
+      },
+      "appliance_repair": {
+        "en": 16,
+        "hinglish": 16,
+        "hi": 16
+      },
+      "painter": {
+        "en": 16,
+        "hinglish": 16,
+        "hi": 16
+      },
+      "home_cleaning": {
+        "en": 16,
+        "hinglish": 16,
+        "hi": 16
+      },
+      "pest_control": {
+        "en": 16,
+        "hinglish": 16,
+        "hi": 16
+      },
+      "salon_at_home": {
+        "en": 16,
+        "hinglish": 16,
+        "hi": 16
+      },
+      "ro_service": {
+        "en": 16,
+        "hinglish": 16,
+        "hi": 16
+      }
+    }
+  },
+  "split": {
+    "seed": 20261206,
+    "train": 360,
+    "validation": 60,
+    "test": 60
+  },
+  "options": {
+    "minDf": 1,
+    "maxFeatures": 20000,
+    "epochs": 400,
+    "learningRate": 2,
+    "momentum": 0.9,
+    "l2": 0.0001
+  },
+  "features": 9101,
+  "finalTrainingLoss": 0.1170307520751909,
+  "validation": {
+    "overall": {
+      "n": 60,
+      "correct": 47,
+      "accuracy": 0.7833333333333333,
+      "macroF1": 0.7810289710289711,
+      "perClass": {
+        "electrician": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 3,
+          "support": 6,
+          "precision": 0.75,
+          "recall": 0.5,
+          "f1": 0.6
+        },
+        "plumber": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 1,
+          "support": 6,
+          "precision": 0.7142857142857143,
+          "recall": 0.8333333333333334,
+          "f1": 0.7692307692307692
+        },
+        "carpenter": {
+          "tp": 4,
+          "fp": 3,
+          "fn": 2,
+          "support": 6,
+          "precision": 0.5714285714285714,
+          "recall": 0.6666666666666666,
+          "f1": 0.6153846153846153
+        },
+        "ac_repair": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 1,
+          "support": 6,
+          "precision": 1,
+          "recall": 0.8333333333333334,
+          "f1": 0.9090909090909091
+        },
+        "appliance_repair": {
+          "tp": 5,
+          "fp": 1,
+          "fn": 1,
+          "support": 6,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334
+        },
+        "painter": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 1,
+          "support": 6,
+          "precision": 1,
+          "recall": 0.8333333333333334,
+          "f1": 0.9090909090909091
+        },
+        "home_cleaning": {
+          "tp": 4,
+          "fp": 2,
+          "fn": 2,
+          "support": 6,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666
+        },
+        "pest_control": {
+          "tp": 4,
+          "fp": 1,
+          "fn": 2,
+          "support": 6,
+          "precision": 0.8,
+          "recall": 0.6666666666666666,
+          "f1": 0.7272727272727272
+        },
+        "salon_at_home": {
+          "tp": 6,
+          "fp": 2,
+          "fn": 0,
+          "support": 6,
+          "precision": 0.75,
+          "recall": 1,
+          "f1": 0.8571428571428571
+        },
+        "ro_service": {
+          "tp": 6,
+          "fp": 1,
+          "fn": 0,
+          "support": 6,
+          "precision": 0.8571428571428571,
+          "recall": 1,
+          "f1": 0.923076923076923
+        }
+      }
+    },
+    "byLanguage": {
+      "en": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1,
+        "macroF1": 1,
+        "perClass": {
+          "electrician": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "plumber": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "carpenter": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "ac_repair": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "appliance_repair": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "painter": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "home_cleaning": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "pest_control": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "salon_at_home": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "ro_service": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          }
+        }
+      },
+      "hi": {
+        "n": 20,
+        "correct": 14,
+        "accuracy": 0.7,
+        "macroF1": 0.6704761904761904,
+        "perClass": {
+          "electrician": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "plumber": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "support": 2,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "carpenter": {
+            "tp": 2,
+            "fp": 3,
+            "fn": 0,
+            "support": 2,
+            "precision": 0.4,
+            "recall": 1,
+            "f1": 0.5714285714285715
+          },
+          "ac_repair": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "appliance_repair": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 1,
+            "support": 2,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          },
+          "painter": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "home_cleaning": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 1,
+            "support": 2,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          },
+          "pest_control": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "support": 2,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "salon_at_home": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 0,
+            "support": 2,
+            "precision": 0.6666666666666666,
+            "recall": 1,
+            "f1": 0.8
+          },
+          "ro_service": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          }
+        }
+      },
+      "hinglish": {
+        "n": 20,
+        "correct": 13,
+        "accuracy": 0.65,
+        "macroF1": 0.61,
+        "perClass": {
+          "electrician": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 1,
+            "support": 2,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          },
+          "plumber": {
+            "tp": 2,
+            "fp": 2,
+            "fn": 0,
+            "support": 2,
+            "precision": 0.5,
+            "recall": 1,
+            "f1": 0.6666666666666666
+          },
+          "carpenter": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "support": 2,
+            "precision": 0,
+            "recall": 0,
+            "f1": 0
+          },
+          "ac_repair": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "support": 2,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "appliance_repair": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0,
+            "support": 2,
+            "precision": 1,
+            "recall": 1,
+            "f1": 1
+          },
+          "painter": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "support": 2,
+            "precision": 1,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "home_cleaning": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 1,
+            "support": 2,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          },
+          "pest_control": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 1,
+            "support": 2,
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5
+          },
+          "salon_at_home": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 0,
+            "support": 2,
+            "precision": 0.6666666666666666,
+            "recall": 1,
+            "f1": 0.8
+          },
+          "ro_service": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 0,
+            "support": 2,
+            "precision": 0.6666666666666666,
+            "recall": 1,
+            "f1": 0.8
+          }
+        }
+      }
+    },
+    "rows": [
+      {
+        "text": "need AC gas refilling",
+        "category": "ac_repair",
+        "lang": "en",
+        "predicted": "ac_repair"
+      },
+      {
+        "text": "water dripping from the indoor unit of the split AC",
+        "category": "ac_repair",
+        "lang": "en",
+        "predicted": "ac_repair"
+      },
+      {
+        "text": "एसी ठंडा नहीं कर रहा है",
+        "category": "ac_repair",
+        "lang": "hi",
+        "predicted": "ac_repair"
+      },
+      {
+        "text": "एसी के बाहर वाले यूनिट का पंखा नहीं घूम रहा",
+        "category": "ac_repair",
+        "lang": "hi",
+        "predicted": "ac_repair"
+      },
+      {
+        "text": "AC se paani tapak raha hai",
+        "category": "ac_repair",
+        "lang": "hinglish",
+        "predicted": "plumber"
+      },
+      {
+        "text": "AC nikalwa ke naye flat me lagwana hai",
+        "category": "ac_repair",
+        "lang": "hinglish",
+        "predicted": "ac_repair"
+      },
+      {
+        "text": "fridge making loud noise at night",
+        "category": "appliance_repair",
+        "lang": "en",
+        "predicted": "appliance_repair"
+      },
+      {
+        "text": "mixer grinder motor making burning smell",
+        "category": "appliance_repair",
+        "lang": "en",
+        "predicted": "appliance_repair"
+      },
+      {
+        "text": "चिमनी का सक्शन कमज़ोर है",
+        "category": "appliance_repair",
+        "lang": "hi",
+        "predicted": "home_cleaning"
+      },
+      {
+        "text": "वॉशिंग मशीन घुमाते समय ज़ोर से आवाज़ करती है",
+        "category": "appliance_repair",
+        "lang": "hi",
+        "predicted": "appliance_repair"
+      },
+      {
+        "text": "washing machine se paani bahar nikal raha hai",
+        "category": "appliance_repair",
+        "lang": "hinglish",
+        "predicted": "appliance_repair"
+      },
+      {
+        "text": "geyser me paani garam nahi ho raha",
+        "category": "appliance_repair",
+        "lang": "hinglish",
+        "predicted": "appliance_repair"
+      },
+      {
+        "text": "door is scraping the floor, needs planing",
+        "category": "carpenter",
+        "lang": "en",
+        "predicted": "carpenter"
+      },
+      {
+        "text": "kitchen cabinet shutter is hanging loose",
+        "category": "carpenter",
+        "lang": "en",
+        "predicted": "carpenter"
+      },
+      {
+        "text": "अलमारी का दरवाज़ा टूट गया है",
+        "category": "carpenter",
+        "lang": "hi",
+        "predicted": "carpenter"
+      },
+      {
+        "text": "मेज़ की दराज़ का हैंडल टूट गया",
+        "category": "carpenter",
+        "lang": "hi",
+        "predicted": "carpenter"
+      },
+      {
+        "text": "bed ki ek taang dheeli ho gayi",
+        "category": "carpenter",
+        "lang": "hinglish",
+        "predicted": "electrician"
+      },
+      {
+        "text": "kursi hil rahi hai, joint khul gaya",
+        "category": "carpenter",
+        "lang": "hinglish",
+        "predicted": "plumber"
+      },
+      {
+        "text": "the main switch keeps tripping during rain",
+        "category": "electrician",
+        "lang": "en",
+        "predicted": "electrician"
+      },
+      {
+        "text": "all lights in the house dim when the water motor starts",
+        "category": "electrician",
+        "lang": "en",
+        "predicted": "electrician"
+      },
+      {
+        "text": "बिस्तर के पास वाले स्विच से जलने की बदबू",
+        "category": "electrician",
+        "lang": "hi",
+        "predicted": "appliance_repair"
+      },
+      {
+        "text": "दरवाज़े की घंटी नहीं बज रही, तार देखना है",
+        "category": "electrician",
+        "lang": "hi",
+        "predicted": "carpenter"
+      },
+      {
+        "text": "bijli ke meter ke paas se jalne ki smell aa rahi hai",
+        "category": "electrician",
+        "lang": "hinglish",
+        "predicted": "electrician"
+      },
+      {
+        "text": "pankha chal nahi raha, bas awaaz aa rahi hai",
+        "category": "electrician",
+        "lang": "hinglish",
+        "predicted": "ro_service"
+      },
+      {
+        "text": "deep cleaning of the full flat before moving in",
+        "category": "home_cleaning",
+        "lang": "en",
+        "predicted": "home_cleaning"
+      },
+      {
+        "text": "mattress cleaning, kids spilled juice",
+        "category": "home_cleaning",
+        "lang": "en",
+        "predicted": "home_cleaning"
+      },
+      {
+        "text": "पर्दे घर पर ही धुलवाने हैं",
+        "category": "home_cleaning",
+        "lang": "hi",
+        "predicted": "salon_at_home"
+      },
+      {
+        "text": "मरम्मत के बाद पूरे घर में धूल है, सफाई चाहिए",
+        "category": "home_cleaning",
+        "lang": "hi",
+        "predicted": "home_cleaning"
+      },
+      {
+        "text": "party ke baad ghar ki safai",
+        "category": "home_cleaning",
+        "lang": "hinglish",
+        "predicted": "home_cleaning"
+      },
+      {
+        "text": "renovation ke baad pure ghar me dhool hai, safai chahiye",
+        "category": "home_cleaning",
+        "lang": "hinglish",
+        "predicted": "salon_at_home"
+      },
+      {
+        "text": "repaint the main gate and window grills",
+        "category": "painter",
+        "lang": "en",
+        "predicted": "painter"
+      },
+      {
+        "text": "need a quote for painting a 3BHK interior",
+        "category": "painter",
+        "lang": "en",
+        "predicted": "painter"
+      },
+      {
+        "text": "एक दीवार पर टेक्सचर पेंट चाहिए",
+        "category": "painter",
+        "lang": "hi",
+        "predicted": "painter"
+      },
+      {
+        "text": "दीवार पर सीलन है, पेंट उतर रहा है",
+        "category": "painter",
+        "lang": "hi",
+        "predicted": "painter"
+      },
+      {
+        "text": "deewar pe safed namak jaise dhabbe aa rahe hain",
+        "category": "painter",
+        "lang": "hinglish",
+        "predicted": "pest_control"
+      },
+      {
+        "text": "hall ki deewar pe stencil design chahiye",
+        "category": "painter",
+        "lang": "hinglish",
+        "predicted": "painter"
+      },
+      {
+        "text": "flies everywhere near the dustbin",
+        "category": "pest_control",
+        "lang": "en",
+        "predicted": "pest_control"
+      },
+      {
+        "text": "small black ants in the sugar container",
+        "category": "pest_control",
+        "lang": "en",
+        "predicted": "pest_control"
+      },
+      {
+        "text": "लकड़ी के दरवाज़े में दीमक लग गई है",
+        "category": "pest_control",
+        "lang": "hi",
+        "predicted": "carpenter"
+      },
+      {
+        "text": "बिस्तर में खटमल हैं",
+        "category": "pest_control",
+        "lang": "hi",
+        "predicted": "pest_control"
+      },
+      {
+        "text": "balcony pe madhumakhi ka chhatta hai",
+        "category": "pest_control",
+        "lang": "hinglish",
+        "predicted": "home_cleaning"
+      },
+      {
+        "text": "almari me kitabon ko keede kha rahe hain",
+        "category": "pest_control",
+        "lang": "hinglish",
+        "predicted": "pest_control"
+      },
+      {
+        "text": "water tank overflow pipe is broken",
+        "category": "plumber",
+        "lang": "en",
+        "predicted": "plumber"
+      },
+      {
+        "text": "drain water coming back up in the balcony",
+        "category": "plumber",
+        "lang": "en",
+        "predicted": "plumber"
+      },
+      {
+        "text": "टॉयलेट सीट हिल रही है और नीचे से पानी आता है",
+        "category": "plumber",
+        "lang": "hi",
+        "predicted": "plumber"
+      },
+      {
+        "text": "नल की टोंटी बदलनी है",
+        "category": "plumber",
+        "lang": "hi",
+        "predicted": "carpenter"
+      },
+      {
+        "text": "washbasin ke neeche se paani tapak raha hai",
+        "category": "plumber",
+        "lang": "hinglish",
+        "predicted": "plumber"
+      },
+      {
+        "text": "naya wash basin lagwana hai",
+        "category": "plumber",
+        "lang": "hinglish",
+        "predicted": "plumber"
+      },
+      {
+        "text": "purifier water has a bad smell",
+        "category": "ro_service",
+        "lang": "en",
+        "predicted": "ro_service"
+      },
+      {
+        "text": "RO not starting after a power cut",
+        "category": "ro_service",
+        "lang": "en",
+        "predicted": "ro_service"
+      },
+      {
+        "text": "आरओ के पानी का टीडीएस बहुत ज़्यादा है",
+        "category": "ro_service",
+        "lang": "hi",
+        "predicted": "ro_service"
+      },
+      {
+        "text": "आरओ से पानी नहीं आ रहा",
+        "category": "ro_service",
+        "lang": "hi",
+        "predicted": "ro_service"
+      },
+      {
+        "text": "purifier ki servicing karwani hai",
+        "category": "ro_service",
+        "lang": "hinglish",
+        "predicted": "ro_service"
+      },
+      {
+        "text": "purifier ki tanki me hari kaai jam gayi",
+        "category": "ro_service",
+        "lang": "hinglish",
+        "predicted": "ro_service"
+      },
+      {
+        "text": "mehendi for a function at home",
+        "category": "salon_at_home",
+        "lang": "en",
+        "predicted": "salon_at_home"
+      },
+      {
+        "text": "haircut at home for my father",
+        "category": "salon_at_home",
+        "lang": "en",
+        "predicted": "salon_at_home"
+      },
+      {
+        "text": "डी टैन और ब्लीच घर पर",
+        "category": "salon_at_home",
+        "lang": "hi",
+        "predicted": "salon_at_home"
+      },
+      {
+        "text": "आइब्रो और फेस क्लीनअप",
+        "category": "salon_at_home",
+        "lang": "hi",
+        "predicted": "salon_at_home"
+      },
+      {
+        "text": "aaj shaam party makeup aur hairstyle ghar pe",
+        "category": "salon_at_home",
+        "lang": "hinglish",
+        "predicted": "salon_at_home"
+      },
+      {
+        "text": "dadaji bahar nahi ja sakte, ghar pe haircut chahiye",
+        "category": "salon_at_home",
+        "lang": "hinglish",
+        "predicted": "salon_at_home"
+      }
+    ]
+  }
+}

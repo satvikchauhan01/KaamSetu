@@ -1,0 +1,256 @@
+@import "tailwindcss";
+
+/* The `dark:` variant follows the class on <html>, set by the theme script and ThemeProvider. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  Design tokens. Components use the semantic names (canvas, surface, ink, line, primary,
+  success...) and never pick a light or dark shade themselves: html.dark below swaps the
+  values, so every screen gets both themes for free.
+*/
+@theme {
+  --font-sans: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Noto Sans Devanagari", "Nirmala UI", "Mangal", sans-serif;
+
+  --color-brand-50: #f3f1ff;
+  --color-brand-100: #e9e5ff;
+  --color-brand-200: #d5ceff;
+  --color-brand-300: #b5a8ff;
+  --color-brand-400: #9178ff;
+  --color-brand-500: #7352ff;
+  --color-brand-600: #6236f5;
+  --color-brand-700: #5326d9;
+  --color-brand-800: #4520b0;
+  --color-brand-900: #3a1d8c;
+  --color-brand-950: #230f5c;
+
+  --color-saffron-50: #fff6ed;
+  --color-saffron-100: #ffead4;
+  --color-saffron-300: #ffb070;
+  --color-saffron-400: #ff8a37;
+  --color-saffron-500: #ff6a10;
+  --color-saffron-600: #f04f06;
+
+  --color-canvas: #f6f6fb;
+  --color-surface: #ffffff;
+  --color-surface-2: #f2f1f8;
+  --color-surface-3: #e8e7f2;
+  --color-line: #e5e4ef;
+  --color-line-strong: #cfcde0;
+  --color-ink: #15121f;
+  --color-ink-2: #4b475e;
+  --color-muted: #75718b;
+
+  --color-primary: #6236f5;
+  --color-primary-hover: #5326d9;
+  --color-primary-fg: #ffffff;
+  --color-primary-soft: #f1edff;
+  --color-primary-ink: #4f25d6;
+
+  --color-accent: #ff6a10;
+  --color-accent-soft: #fff1e6;
+  --color-accent-ink: #c2410c;
+
+  --color-success: #059669;
+  --color-success-soft: #e8faf2;
+  --color-success-ink: #047857;
+  --color-warning: #d97706;
+  --color-warning-soft: #fff6e5;
+  --color-warning-ink: #92400e;
+  --color-danger: #dc2626;
+  --color-danger-soft: #fff0f0;
+  --color-danger-ink: #b91c1c;
+  --color-info: #0284c7;
+  --color-info-soft: #eaf6ff;
+  --color-info-ink: #075985;
+
+  --shadow-card: 0 1px 2px rgb(21 18 31 / 0.04), 0 4px 16px -4px rgb(21 18 31 / 0.06);
+  --shadow-lift: 0 2px 4px rgb(21 18 31 / 0.04), 0 18px 40px -12px rgb(76 38 217 / 0.25);
+  --shadow-glow: 0 10px 30px -8px rgb(98 54 245 / 0.55);
+
+  --radius-card: 1.25rem;
+
+  --animate-fade-up: fade-up 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-fade-in: fade-in 0.3s ease-out both;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-pop: pop 0.25s cubic-bezier(0.2, 0.9, 0.3, 1.3) both;
+  --animate-pulse-ring: pulse-ring 1.6s ease-out infinite;
+
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  @keyframes shimmer {
+    from { background-position: -400px 0; }
+    to { background-position: 400px 0; }
+  }
+  @keyframes pop {
+    from { opacity: 0; transform: scale(0.92); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes pulse-ring {
+    0% { box-shadow: 0 0 0 0 var(--pulse-color, rgb(220 38 38 / 0.45)); }
+    100% { box-shadow: 0 0 0 14px rgb(220 38 38 / 0); }
+  }
+}
+
+@layer base {
+  html.dark {
+    --color-canvas: #0b0a14;
+    --color-surface: #14121f;
+    --color-surface-2: #1c1a2b;
+    --color-surface-3: #272439;
+    --color-line: #2a2740;
+    --color-line-strong: #3b3756;
+    --color-ink: #f4f3fb;
+    --color-ink-2: #c4c1d8;
+    --color-muted: #9490ab;
+
+    --color-primary: #7b5cff;
+    --color-primary-hover: #8d72ff;
+    --color-primary-fg: #ffffff;
+    --color-primary-soft: color-mix(in oklab, #7b5cff 18%, transparent);
+    --color-primary-ink: #b6a5ff;
+
+    --color-accent: #ff8a37;
+    --color-accent-soft: color-mix(in oklab, #ff8a37 16%, transparent);
+    --color-accent-ink: #ffb27a;
+
+    --color-success: #34d399;
+    --color-success-soft: color-mix(in oklab, #34d399 15%, transparent);
+    --color-success-ink: #6ee7b7;
+    --color-warning: #fbbf24;
+    --color-warning-soft: color-mix(in oklab, #fbbf24 14%, transparent);
+    --color-warning-ink: #fcd34d;
+    --color-danger: #f87171;
+    --color-danger-soft: color-mix(in oklab, #f87171 15%, transparent);
+    --color-danger-ink: #fca5a5;
+    --color-info: #38bdf8;
+    --color-info-soft: color-mix(in oklab, #38bdf8 15%, transparent);
+    --color-info-ink: #7dd3fc;
+
+    --shadow-card: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 8px 24px -12px rgb(0 0 0 / 0.6);
+    --shadow-lift: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 22px 44px -16px rgb(0 0 0 / 0.75);
+    --shadow-glow: 0 10px 34px -8px rgb(123 92 255 / 0.6);
+  }
+
+  body {
+    @apply bg-canvas text-ink antialiased;
+    font-feature-settings: "ss01", "cv11";
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    @apply text-ink;
+    letter-spacing: -0.02em;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--color-primary) 30%, transparent);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+  /* Theme switches fade; page loads do not (the class is added only while switching). */
+  html.theme-transition,
+  html.theme-transition *,
+  html.theme-transition *::before,
+  html.theme-transition *::after {
+    transition: background-color 0.25s ease, border-color 0.25s ease, color 0.2s ease, fill 0.2s ease !important;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-line-strong) transparent;
+  }
+  input[type="date"], input[type="time"] {
+    color-scheme: light;
+  }
+  html.dark input[type="date"], html.dark input[type="time"] {
+    color-scheme: dark;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Brand gradient: violet to fuchsia to saffron. */
+@utility bg-aurora {
+  background-image: linear-gradient(120deg, #5b2cf0 0%, #8b3cf7 35%, #d946ef 65%, #ff7a1a 100%);
+}
+@utility text-aurora {
+  background-image: linear-gradient(100deg, #6a3cff 0%, #c13cf2 50%, #ff7a1a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+html.dark .text-aurora {
+  background-image: linear-gradient(100deg, #a58cff 0%, #e879f9 50%, #ffa45c 100%);
+}
+/* Soft coloured glow behind hero sections. */
+@utility bg-mesh {
+  background-image:
+    radial-gradient(at 12% 18%, color-mix(in oklab, #7352ff 22%, transparent) 0, transparent 50%),
+    radial-gradient(at 88% 8%, color-mix(in oklab, #ff8a37 18%, transparent) 0, transparent 45%),
+    radial-gradient(at 70% 90%, color-mix(in oklab, #d946ef 14%, transparent) 0, transparent 50%);
+}
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--color-ink) 6%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-ink) 6%, transparent) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+@utility glass {
+  background-color: color-mix(in oklab, var(--color-surface) 78%, transparent);
+  backdrop-filter: saturate(1.6) blur(14px);
+  -webkit-backdrop-filter: saturate(1.6) blur(14px);
+}
+@utility skeleton {
+  background-color: var(--color-surface-2);
+  background-image: linear-gradient(90deg, transparent 0, color-mix(in oklab, var(--color-surface-3) 90%, transparent) 50%, transparent 100%);
+  background-size: 400px 100%;
+  background-repeat: no-repeat;
+  animation: var(--animate-shimmer);
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+/* Leaflet sits inside rounded cards; keep its controls under the sticky header and themed. */
+.leaflet-container {
+  font: inherit;
+  z-index: 0;
+  background: var(--color-surface-2);
+}
+html.dark .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(0.92) contrast(0.88) saturate(0.55);
+}
+html.dark .leaflet-control-attribution,
+html.dark .leaflet-bar a {
+  background: var(--color-surface) !important;
+  color: var(--color-ink-2) !important;
+  border-color: var(--color-line) !important;
+}
+html.dark .leaflet-control-attribution a {
+  color: var(--color-primary-ink) !important;
+}
+
+/* Devanagari has tall vowel marks above and below the line, so the tight line heights
+   used for Latin headings would clip them. Unlayered on purpose: it must win over the
+   leading-* utilities, which live in a cascade layer. */
+:lang(hi) :is(h1, h2, h3) {
+  line-height: 1.3;
+}

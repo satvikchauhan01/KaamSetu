@@ -1,0 +1,13 @@
+{
+  "script": "evaluation/ranking/ndcg.js",
+  "mode": "self-test",
+  "ranAt": "2026-12-06T15:41:49.332Z",
+  "note": "Deterministic mathematical unit verification only (NOT human user study data, R8.1).",
+  "assertions": {
+    "exactIdealOrderNdcg5": 1,
+    "disjointOrderNdcg5": 0,
+    "reversedOrderNdcg5": 0.5443,
+    "syntheticUrgentFixtureKaamsetuNdcg5": 1
+  },
+  "passed": true
+}

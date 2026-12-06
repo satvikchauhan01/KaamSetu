@@ -1,0 +1,556 @@
+{
+  "study": "KaamSetu Ranking Quality Study (Paper Section VIII-D)",
+  "note": "Generated from seed.data.js. Add real human top-5 choices under each scenario `judgments` array before scoring.",
+  "platformMean": null,
+  "scenarios": [
+    {
+      "id": "normal-painter",
+      "title": "Planned interior wall painting quote (Kothrud)",
+      "category": "painter",
+      "urgent": false,
+      "candidates": [
+        {
+          "id": "prov_9",
+          "name": "Sanjay B.",
+          "area": "Katraj",
+          "distanceKm": 6.7,
+          "serviceRadiusKm": 15,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 0,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 9
+        },
+        {
+          "id": "prov_21",
+          "name": "Babu S.",
+          "area": "Erandwane",
+          "distanceKm": 0.3,
+          "serviceRadiusKm": 8,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 0,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 18
+        },
+        {
+          "id": "prov_37",
+          "name": "Vijay L.",
+          "area": "Karve Nagar",
+          "distanceKm": 2.9,
+          "serviceRadiusKm": 12,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 0,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 11
+        },
+        {
+          "id": "prov_38",
+          "name": "Shankar B.",
+          "area": "Lohegaon",
+          "distanceKm": 13.1,
+          "serviceRadiusKm": 15,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 0,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 20
+        },
+        {
+          "id": "prov_39",
+          "name": "Amit J.",
+          "area": "Kasba Peth",
+          "distanceKm": 2.7,
+          "serviceRadiusKm": 6,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 0,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 4
+        }
+      ],
+      "judgments": []
+    },
+    {
+      "id": "normal-carpenter",
+      "title": "Door lock fitting & cabinet repair this week (Aundh)",
+      "category": "carpenter",
+      "urgent": false,
+      "candidates": [
+        {
+          "id": "prov_5",
+          "name": "Ganesh T.",
+          "area": "Aundh",
+          "distanceKm": 1.5,
+          "serviceRadiusKm": 9,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 20000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 14
+        },
+        {
+          "id": "prov_21",
+          "name": "Babu S.",
+          "area": "Erandwane",
+          "distanceKm": 4,
+          "serviceRadiusKm": 8,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 24000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 18
+        },
+        {
+          "id": "prov_22",
+          "name": "Harish O.",
+          "area": "Hadapsar",
+          "distanceKm": 12.7,
+          "serviceRadiusKm": 14,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 20000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 7
+        },
+        {
+          "id": "prov_23",
+          "name": "Yusuf K.",
+          "area": "Yerawada",
+          "distanceKm": 5.6,
+          "serviceRadiusKm": 8,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 18000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 5,
+          "slotLabel": "today",
+          "experienceYears": 4
+        },
+        {
+          "id": "prov_24",
+          "name": "Tushar E.",
+          "area": "Chinchwad",
+          "distanceKm": 10.3,
+          "serviceRadiusKm": 12,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 22000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 11
+        }
+      ],
+      "judgments": []
+    },
+    {
+      "id": "normal-cleaning",
+      "title": "Weekend kitchen deep cleaning (Koregaon Park)",
+      "category": "home_cleaning",
+      "urgent": false,
+      "candidates": [
+        {
+          "id": "prov_8",
+          "name": "Meena J.",
+          "area": "Kharadi",
+          "distanceKm": 5.5,
+          "serviceRadiusKm": 10,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 35000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 4
+        },
+        {
+          "id": "prov_33",
+          "name": "Sunita P.",
+          "area": "Koregaon Park",
+          "distanceKm": 0.3,
+          "serviceRadiusKm": 8,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 40000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 7
+        },
+        {
+          "id": "prov_34",
+          "name": "Rekha M.",
+          "area": "Warje",
+          "distanceKm": 11.5,
+          "serviceRadiusKm": 13,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 32000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 2,
+          "slotLabel": "today in 2h",
+          "experienceYears": 3
+        },
+        {
+          "id": "prov_35",
+          "name": "Lata S.",
+          "area": "Aundh",
+          "distanceKm": 9.2,
+          "serviceRadiusKm": 11,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 35000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 1.5,
+          "slotLabel": "today in 2h",
+          "experienceYears": 9
+        },
+        {
+          "id": "prov_36",
+          "name": "Asha V.",
+          "area": "Market Yard",
+          "distanceKm": 6.2,
+          "serviceRadiusKm": 8,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 35000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 5
+        }
+      ],
+      "judgments": []
+    },
+    {
+      "id": "urgent-electrician",
+      "title": "Urgent main-switch tripping right now (Shivajinagar)",
+      "category": "electrician",
+      "urgent": true,
+      "candidates": [
+        {
+          "id": "prov_0",
+          "name": "Ramesh K.",
+          "area": "Kothrud",
+          "distanceKm": 4.6,
+          "serviceRadiusKm": 8,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 15000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 6
+        },
+        {
+          "id": "prov_1",
+          "name": "Sunil P.",
+          "area": "Shivajinagar",
+          "distanceKm": 0.6,
+          "serviceRadiusKm": 6,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 15000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 3
+        },
+        {
+          "id": "prov_2",
+          "name": "Imran S.",
+          "area": "Hadapsar",
+          "distanceKm": 9,
+          "serviceRadiusKm": 10,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 15000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 11
+        },
+        {
+          "id": "prov_12",
+          "name": "Mahesh G.",
+          "area": "Kothrud",
+          "distanceKm": 5.5,
+          "serviceRadiusKm": 7,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 16000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 9
+        },
+        {
+          "id": "prov_13",
+          "name": "Farhan A.",
+          "area": "Kondhwa",
+          "distanceKm": 8.3,
+          "serviceRadiusKm": 10,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 13000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 5,
+          "slotLabel": "today",
+          "experienceYears": 4
+        },
+        {
+          "id": "prov_14",
+          "name": "Rohit W.",
+          "area": "Pimpri",
+          "distanceKm": 12.6,
+          "serviceRadiusKm": 14,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 18000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 1.5,
+          "slotLabel": "today in 2h",
+          "experienceYears": 12
+        },
+        {
+          "id": "prov_15",
+          "name": "Ajay C.",
+          "area": "Swargate",
+          "distanceKm": 3,
+          "serviceRadiusKm": 5,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 13000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 2
+        }
+      ],
+      "judgments": []
+    },
+    {
+      "id": "urgent-plumber",
+      "title": "Urgent pipe leakage in bathroom (Baner)",
+      "category": "plumber",
+      "urgent": true,
+      "candidates": [
+        {
+          "id": "prov_3",
+          "name": "Vikas M.",
+          "area": "Baner",
+          "distanceKm": 3.9,
+          "serviceRadiusKm": 7,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 15000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 8
+        },
+        {
+          "id": "prov_4",
+          "name": "Joseph D.",
+          "area": "Camp",
+          "distanceKm": 6,
+          "serviceRadiusKm": 7,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 15000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 2
+        },
+        {
+          "id": "prov_16",
+          "name": "Nitin H.",
+          "area": "Kalyani Nagar",
+          "distanceKm": 8.1,
+          "serviceRadiusKm": 10,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 17000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 10
+        },
+        {
+          "id": "prov_17",
+          "name": "Rafiq M.",
+          "area": "Sinhagad Road",
+          "distanceKm": 7.1,
+          "serviceRadiusKm": 9,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 15000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 2,
+          "slotLabel": "today in 2h",
+          "experienceYears": 6
+        },
+        {
+          "id": "prov_18",
+          "name": "Suresh Y.",
+          "area": "Model Colony",
+          "distanceKm": 1.7,
+          "serviceRadiusKm": 6,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 19000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 3,
+          "slotLabel": "today",
+          "experienceYears": 15
+        },
+        {
+          "id": "prov_19",
+          "name": "Ravi D.",
+          "area": "Wanowrie",
+          "distanceKm": 9.4,
+          "serviceRadiusKm": 11,
+          "ratingSum": 0,
+          "ratingCount": 0,
+          "pricePaise": 13000,
+          "reliability": {
+            "acceptanceRate": 0.85,
+            "cancellationRate": 0.05,
+            "fromPlatform": true
+          },
+          "hoursToSlot": 1.5,
+          "slotLabel": "today in 2h",
+          "experienceYears": 3
+        }
+      ],
+      "judgments": []
+    }
+  ]
+}
