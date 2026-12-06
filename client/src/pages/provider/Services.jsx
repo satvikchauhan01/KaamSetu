@@ -48,7 +48,7 @@ export default function Services() {
   if (loading) return <SkeletonCards count={4} />;
   if (error) return <ErrorText error={error} onRetry={reload} />;
   const { categories, services } = data;
-  const set = (key) => (e) => setForm({ ...form, [key]: e.target.value });
+  const set = (key) => (e) => setForm((f) => ({ ...f, [key]: e.target.value }));
   const open = (f) => { clearError(); setForm(f); };
 
   const save = (e) => {

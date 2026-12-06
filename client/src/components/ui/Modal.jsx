@@ -7,21 +7,25 @@ import { tr } from '../../lib/i18nText.js';
 // returns to the opener afterwards, and the page behind does not scroll.
 export function Modal({ open, onClose, title, description, children, footer, size = 'md' }) {
   const panel = useRef(null);
+  const onCloseRef = useRef(onClose);
+  onCloseRef.current = onClose;
 
   useEffect(() => {
     if (!open) return undefined;
     const opener = document.activeElement;
-    const onKey = (e) => { if (e.key === 'Escape') onClose(); };
+    const onKey = (e) => { if (e.key === 'Escape') onCloseRef.current?.(); };
     document.addEventListener('keydown', onKey);
     const overflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    panel.current?.querySelector('input, textarea, select, button:not([data-close])')?.focus();
+    if (!panel.current?.contains(document.activeElement)) {
+      panel.current?.querySelector('input, textarea, select, button:not([data-close])')?.focus();
+    }
     return () => {
       document.removeEventListener('keydown', onKey);
       document.body.style.overflow = overflow;
       opener?.focus?.();
     };
-  }, [open, onClose]);
+  }, [open]);
 
   if (!open) return null;
   const width = { sm: 'max-w-sm', md: 'max-w-lg', lg: 'max-w-2xl' }[size];

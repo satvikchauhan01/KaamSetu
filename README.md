@@ -58,6 +58,14 @@ npm run create-admin -- --phone 9876543210 --name "Your Name"
 
 It asks for a password of at least 12 characters (or reads it from the `ADMIN_PASSWORD` environment variable).
 
+**Windows PowerShell** drops the `--` before passing the command to npm, so npm swallows `--phone` and
+the script says "Give a 10-digit Indian mobile number". From the `server` folder, call the script with
+node instead (the same works for the seed: `node src/seed/seed.js --reset --city lpu`):
+
+```
+node scripts/create-admin.js --phone 9876543210 --name "Your Name"
+```
+
 ## Demo data
 
 With the database running:
@@ -75,7 +83,21 @@ All demo accounts use the password `demo1234`. The data is fake on purpose: phon
 | Customers | 9000000002, 9000000003 |
 | Providers | 9000000100 to 9000000149 (50 providers across all 10 categories; 9000000111, 9000000120 and 9000000132 are waiting for the document check) |
 
-The demo city is Pune. Change `DEMO_CITY` in `server/src/seed/seed.data.js` to use your own.
+The demo city is Pune. `--city lpu` places the same providers around Lovely Professional University,
+Phagwara instead (cities live in `server/src/seed/seed.cities.js`); build the client with the same key
+(`VITE_DEMO_CITY=lpu`) so the map and the "demo city" button open there.
+
+Seeding a public site (for example the live Atlas database, from your PC with `MONGO_URI` pointing at it):
+
+```
+npm run seed -- --reset --city lpu --lock-demo-admin
+npm run create-admin -- --phone 9xxxxxxxxx --name "Your Name"
+```
+
+`--lock-demo-admin` creates the demo admin switched off, because its password is in this repository;
+`create-admin` then adds your own admin (it asks for the password). The other demo accounts stay usable
+by anyone who reads this README. The demo "ID proof" files are written to the machine that runs the
+seed, so on a hosted server the admin cannot open them.
 
 ## Problem classifier
 
