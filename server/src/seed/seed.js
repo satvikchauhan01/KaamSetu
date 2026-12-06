@@ -1,5 +1,8 @@
 // Fills the development database with clearly fake demo data (R8.4).
 // Usage: npm run seed -- --reset      (wipes the KaamSetu dev database first)
+//        --city lpu                    (place the providers around LPU, Phagwara; default pune)
+//        --lock-demo-admin             (create the demo admin switched off: use on a public site,
+//                                       since its password is in the repository)
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,7 +20,8 @@ import { Availability } from '../modules/availability/availability.model.js';
 import { applyVerification } from '../modules/providers/verification.state.js';
 import { ProviderDocument } from '../modules/documents/document.model.js';
 import { documentsDir } from '../modules/documents/upload.js';
-import { DEMO_CITY, DEMO_HOURS, DEMO_PASSWORD, DEMO_PROVIDERS, DEMO_SERVICES } from './seed.data.js';
+import { DEMO_HOURS, DEMO_PASSWORD, DEMO_PROVIDERS, DEMO_SERVICES } from './seed.data.js';
+import { areaLabel, demoCity, pointFor } from './seed.cities.js';
 import { makeDemoPdf } from './demoPdf.js';
 
 async function saveDemoDocument(providerId, name) {
@@ -50,8 +54,15 @@ async function loadAllModels() {
   }
 }
 
+const option = (name) => {
+  const i = process.argv.indexOf(`--${name}`);
+  return i > -1 ? process.argv[i + 1] : undefined;
+};
+
 async function main() {
   if (env.isProduction) throw new Error('Refusing to seed a production database');
+  const city = demoCity(option('city'));
+  const lockDemoAdmin = process.argv.includes('--lock-demo-admin');
   await loadAllModels();
   await connectDb(env.mongoUri);
 
@@ -68,7 +79,7 @@ async function main() {
   }
 
   const passwordHash = await bcrypt.hash(DEMO_PASSWORD, BCRYPT_COST);
-  const admin = await User.create({ name: 'Demo Admin', phone: '9000000001', passwordHash, role: ROLES.ADMIN });
+  const admin = await User.create({ name: 'Demo Admin', phone: '9000000001', passwordHash, role: ROLES.ADMIN, active: !lockDemoAdmin });
   await User.create([
     { name: 'Demo Customer One', phone: '9000000002', passwordHash, role: ROLES.CUSTOMER },
     { name: 'Demo Customer Two', phone: '9000000003', passwordHash, role: ROLES.CUSTOMER },
@@ -83,9 +94,9 @@ async function main() {
       bio: p.bio,
       categories: [p.category, ...(p.also ?? [])],
       experienceYears: p.experienceYears,
-      area: `${p.area}, ${DEMO_CITY.name}`,
+      area: areaLabel(city, p),
       serviceRadiusKm: p.radiusKm,
-      location: { type: 'Point', coordinates: [DEMO_CITY.lng + p.dLng, DEMO_CITY.lat + p.dLat] },
+      location: { type: 'Point', coordinates: [pointFor(city, p).lng, pointFor(city, p).lat] },
     });
     // Same path as a real provider: a document is uploaded, which submits the
     // profile; then the admin approves. The document says it is not a real ID.
@@ -97,8 +108,9 @@ async function main() {
     await Offering.create(offeringsFor(p, provider._id));
   }
 
-  logger.info(`Seeded ${DEMO_PROVIDERS.length} providers around ${DEMO_CITY.name}`);
-  logger.info(`Logins (password "${DEMO_PASSWORD}"): admin 9000000001, customers 9000000002 / 9000000003, providers 9000000100 to 90000001${String(DEMO_PROVIDERS.length - 1).padStart(2, '0')}`);
+  logger.info(`Seeded ${DEMO_PROVIDERS.length} providers around ${city.name} (${city.lat}, ${city.lng})`);
+  if (lockDemoAdmin) logger.info('Demo admin 9000000001 is switched off; create your own with `npm run create-admin`');
+  logger.info(`Logins (password "${DEMO_PASSWORD}"): ${lockDemoAdmin ? '' : 'admin 9000000001, '}customers 9000000002 / 9000000003, providers 9000000100 to 90000001${String(DEMO_PROVIDERS.length - 1).padStart(2, '0')}`);
   await mongoose.disconnect();
 }
 
