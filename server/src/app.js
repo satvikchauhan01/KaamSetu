@@ -33,7 +33,7 @@ export function createApp({ now = () => new Date() } = {}) {
   registerIssueHandlers();
   const app = express();
   app.disable('x-powered-by');
-  app.set('trust proxy', 1);
+  app.set('trust proxy', env.trustProxy);
   app.use(requestId);
   app.use(helmet());
   app.use(cors({ origin: env.clientOrigins, credentials: true }));

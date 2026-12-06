@@ -26,6 +26,11 @@ test('a complete production configuration starts, with warnings for test-only ad
   assert.ok(warnings.some((w) => /PAYMENT_PROVIDER=mock/.test(w)));
 });
 
+test('TRUST_PROXY=2 (Vercel rewrites in front of Render) is accepted', () => {
+  const run = load({ ...good, TRUST_PROXY: '2' });
+  assert.equal(run.status, 0, run.stderr);
+});
+
 test('missing or contradictory production settings stop the server at start-up', () => {
   const cases = [
     [{ JWT_SECRET: undefined }, /JWT_SECRET must be set/],
@@ -35,6 +40,8 @@ test('missing or contradictory production settings stop the server at start-up',
     [{ COOKIE_SAMESITE: 'loose' }, /lax, strict or none/],
     [{ PAYMENT_PROVIDER: 'paypal' }, /mock or razorpay/],
     [{ PAYMENT_PROVIDER: 'razorpay', RAZORPAY_KEY_ID: 'rzp_test_1' }, /needs RAZORPAY_KEY_ID/],
+    [{ TRUST_PROXY: 'yes' }, /TRUST_PROXY must be a whole number/],
+    [{ TRUST_PROXY: '-1' }, /TRUST_PROXY must be a whole number/],
   ];
   for (const [change, message] of cases) {
     const vars = { ...good, ...change };

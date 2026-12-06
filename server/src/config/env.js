@@ -34,6 +34,10 @@ if (paymentProvider === 'razorpay'
 const emailProvider = process.env.EMAIL_PROVIDER || (isTest || isProduction ? 'mock' : 'log');
 if (isProduction && ['mock', 'log'].includes(emailProvider)) envWarnings.push('No real e-mail provider: password-reset links are not delivered');
 if (isProduction && paymentProvider === 'mock') envWarnings.push('PAYMENT_PROVIDER=mock: payments use the test checkout and no real money moves');
+// How many proxies sit in front of the server, so req.ip (used by rate limits) is the
+// visitor and not a proxy. 1 = Render alone; 2 = Vercel rewrites, then Render.
+const trustProxy = Number(process.env.TRUST_PROXY ?? 1);
+if (!Number.isInteger(trustProxy) || trustProxy < 0 || trustProxy > 5) throw new Error('TRUST_PROXY must be a whole number from 0 to 5');
 // M3 classifier (paper VI-C). Off by default: the owner chose built-in classification only.
 const classifierLlm = process.env.CLASSIFIER_LLM || 'off';
 if (!['off', 'anthropic'].includes(classifierLlm)) throw new Error('CLASSIFIER_LLM must be off or anthropic');
@@ -51,6 +55,7 @@ export const env = Object.freeze({
   clientOrigins: clientUrl.split(',').map((o) => o.trim()).filter(Boolean),
   cookieSecure,
   cookieSameSite: sameSite,
+  trustProxy,
   uploadDir: process.env.UPLOAD_DIR || 'uploads',
   rateLimitEnabled: process.env.RATE_LIMIT_ENABLED !== 'false',
   logLevel: process.env.LOG_LEVEL || 'info',

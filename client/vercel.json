@@ -1,7 +1,15 @@
 {
   "rewrites": [
     {
-      "source": "/((?!assets/|icons/|sw\\.js$|manifest\\.webmanifest$|favicon\\.svg$).*)",
+      "source": "/api/:path*",
+      "destination": "https://kaamsetu-gcs8.onrender.com/api/:path*"
+    },
+    {
+      "source": "/socket.io/:path*",
+      "destination": "https://kaamsetu-gcs8.onrender.com/socket.io/:path*"
+    },
+    {
+      "source": "/((?!api/|socket\\.io/|assets/|icons/|sw\\.js$|manifest\\.webmanifest$|favicon\\.svg$).*)",
       "destination": "/index.html"
     }
   ]

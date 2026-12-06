@@ -132,6 +132,25 @@ node evaluation/ranking/ndcg.js --self-test                 # NDCG@5 tool (study
 node evaluation/sus/calculate.js --self-test                # SUS calculator (forms in evaluation/sus/)
 ```
 
+## Deploying (Vercel + Render)
+
+The API runs on Render and the React app on Vercel. Vercel forwards `/api` and `/socket.io`
+to Render (`client/vercel.json`), so the browser only talks to the Vercel address and the login
+cookie stays first-party (it works in Safari, on iPhones and in private windows).
+
+1. In `client/vercel.json`, replace `YOUR-SERVICE.onrender.com` with your Render address.
+2. Render environment: `NODE_ENV=production`, `MONGO_URI`, `JWT_SECRET`, `OTP_SECRET`,
+   `CLIENT_URL=https://your-app.vercel.app`, `COOKIE_SECURE=true`, `COOKIE_SAMESITE=lax`,
+   `TRUST_PROXY=2`.
+3. Vercel project: Root Directory `client`, framework Vite, build `npm run build`, output `dist`.
+   Do **not** set `VITE_API_URL`. If the install step fails, set the Install Command to `cd .. && npm ci`.
+4. Check: `https://your-app.vercel.app/api/v1/health` answers like the Render health URL; after a
+   log in and a page reload you are still logged in.
+
+Vercel cannot forward WebSockets, so live updates run on Socket.IO long-polling through the rewrite.
+On Render's free plan the service sleeps after 15 idle minutes (open the health URL before a demo),
+and uploaded documents are lost on every redeploy or restart.
+
 ## Project layout
 
 ```

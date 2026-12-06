@@ -16,7 +16,12 @@ export function RealtimeProvider({ children }) {
   // Keyed on the user id: a new login gets a new connection, a profile refresh does not.
   useEffect(() => {
     if (!user) return undefined;
-    const opts = { withCredentials: true, transports: ['websocket', 'polling'] };
+    // Behind Vercel (no VITE_API_URL), /socket.io is forwarded by a rewrite, and rewrites
+    // cannot carry WebSockets: start on long-polling, which works through it, and let
+    // Socket.IO try the upgrade (it stays on polling if the upgrade fails). Talking to
+    // the API directly, WebSocket first is fine.
+    const transports = API_ORIGIN ? ['websocket', 'polling'] : ['polling', 'websocket'];
+    const opts = { withCredentials: true, transports };
     const socket = API_ORIGIN ? io(API_ORIGIN, opts) : io(opts);
     setState({ socket, connected: false });
     socket.on('connect', () => setState({ socket, connected: true }));
